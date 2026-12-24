@@ -1,0 +1,2234 @@
+{
+  "grades": [
+    {
+      "id": 3,
+      "title": "Khối 3",
+      "subtitle": "Làm quen máy tính, bàn phím, sắp xếp & an toàn",
+      "colorTheme": "blue",
+      "icon": "/assets/icons/topic-hardware.png",
+      "mascot": "/assets/students/student-boy-glasses.png",
+      "exams": [
+        {
+          "id": "g3-de-1",
+          "grade": 3,
+          "examNumber": 1,
+          "title": "Đề 1",
+          "subtitle": "Máy tính và thao tác cơ bản",
+          "questions": [
+            {
+              "id": "g3-e1-q1",
+              "grade": 3,
+              "examId": "g3-de-1",
+              "topicId": "hardware",
+              "difficulty": "easy",
+              "question": "Quan sát hình 1. Bộ phận dùng để gõ chữ và số được đánh dấu số mấy?",
+              "image": "/assets/exams/g3-computer-parts.svg",
+              "imageAlt": "Hình 1. Các bộ phận của máy tính",
+              "options": ["Số 1", "Số 2", "Số 3", "Số 4"],
+              "correctAnswer": "Số 3",
+              "explanation": "Trong Hình 1: số 1 là màn hình, số 2 là thân máy, số 3 là bàn phím (dùng để gõ chữ và số), số 4 là chuột máy tính."
+            },
+            {
+              "id": "g3-e1-q2",
+              "grade": 3,
+              "examId": "g3-de-1",
+              "topicId": "safety",
+              "difficulty": "easy",
+              "question": "Tư thế nào phù hợp khi em sử dụng máy tính?",
+              "image": "/assets/robots/robot-laptop.png",
+              "imageAlt": "Tư thế ngồi học với máy tính",
+              "options": [
+                "Cúi sát mắt vào màn hình.",
+                "Ngồi thẳng lưng, mắt cách màn hình hợp lí.",
+                "Nằm trên bàn để gõ phím.",
+                "Ngồi vẹo người, chân co trên ghế."
+              ],
+              "correctAnswer": "Ngồi thẳng lưng, mắt cách màn hình hợp lí.",
+              "explanation": "Ngồi thẳng lưng, giữ khoảng cách mắt với màn hình khoảng 50–80 cm giúp bảo vệ mắt và cột sống."
+            },
+            {
+              "id": "g3-e1-q3",
+              "grade": 3,
+              "examId": "g3-de-1",
+              "topicId": "hardware",
+              "difficulty": "easy",
+              "question": "Đây là bộ phận nào của máy tính để bàn?",
+              "image": "/assets/devices/device-mouse.png",
+              "imageAlt": "Chuột máy tính",
+              "options": [
+                "Bàn phím",
+                "Chuột máy tính",
+                "Màn hình",
+                "Loa máy tính"
+              ],
+              "correctAnswer": "Chuột máy tính",
+              "explanation": "Chuột máy tính giúp em điều khiển con trỏ trên màn hình để chọn và mở các đối tượng."
+            },
+            {
+              "id": "g3-e1-q4",
+              "grade": 3,
+              "examId": "g3-de-1",
+              "topicId": "hardware",
+              "difficulty": "easy",
+              "question": "Bộ phận nào giúp hiển thị hình ảnh, chữ và kết quả làm việc của máy tính?",
+              "image": "/assets/devices/device-monitor.png",
+              "imageAlt": "Màn hình máy tính",
+              "options": ["Màn hình", "Chuột máy tính", "Loa", "Thân máy"],
+              "correctAnswer": "Màn hình",
+              "explanation": "Màn hình là thiết bị ra giúp hiển thị hình ảnh, văn bản và video cho người dùng xem."
+            },
+            {
+              "id": "g3-e1-q5",
+              "grade": 3,
+              "examId": "g3-de-1",
+              "topicId": "hardware",
+              "difficulty": "medium",
+              "question": "Bộ phận nào của máy tính để bàn thực hiện việc xử lí thông tin và điều khiển hoạt động của máy?",
+              "image": "/assets/icons/topic-hardware.png",
+              "imageAlt": "Thân máy tính",
+              "options": ["Thân máy", "Màn hình", "Bàn phím", "Loa"],
+              "correctAnswer": "Thân máy",
+              "explanation": "Thân máy chứa bộ xử lí và bộ nhớ, là nơi tiếp nhận, xử lí thông tin và điều khiển mọi bộ phận khác."
+            },
+            {
+              "id": "g3-e1-q6",
+              "grade": 3,
+              "examId": "g3-de-1",
+              "topicId": "hardware",
+              "difficulty": "medium",
+              "question": "Với máy tính xách tay (laptop), bộ phận nào thường thay thế cho chuột rời?",
+              "image": "/assets/robots/robot-laptop.png",
+              "imageAlt": "Máy tính xách tay",
+              "options": [
+                "Vùng cảm ứng chuột (Touchpad)",
+                "Ổ cắm điện",
+                "Loa ngoài",
+                "Màn hình cảm biến ánh sáng"
+              ],
+              "correctAnswer": "Vùng cảm ứng chuột (Touchpad)",
+              "explanation": "Máy tính xách tay tích hợp sẵn bàn phím và vùng cảm ứng chuột (Touchpad) ngay trên thân máy."
+            },
+            {
+              "id": "g3-e1-q7",
+              "grade": 3,
+              "examId": "g3-de-1",
+              "topicId": "operations",
+              "difficulty": "easy",
+              "question": "Để chọn một biểu tượng trên màn hình, em dùng thao tác chuột nào?",
+              "image": "/assets/devices/device-mouse.png",
+              "imageAlt": "Thao tác nháy chuột",
+              "options": [
+                "Nháy chuột trái một lần",
+                "Tắt màn hình",
+                "Rút dây chuột",
+                "Nhấn nút nguồn thân máy"
+              ],
+              "correctAnswer": "Nháy chuột trái một lần",
+              "explanation": "Nháy chuột trái một lần vào biểu tượng dùng để chọn đối tượng đó; nháy đúp chuột trái dùng để mở."
+            },
+            {
+              "id": "g3-e1-q8",
+              "grade": 3,
+              "examId": "g3-de-1",
+              "topicId": "operations",
+              "difficulty": "medium",
+              "question": "Để mở phần mềm Paint từ biểu tượng trên màn hình nền, em thực hiện thao tác nào?",
+              "image": "/assets/devices/device-mouse.png",
+              "imageAlt": "Nháy đúp chuột mở phần mềm",
+              "options": [
+                "Nháy đúp chuột trái vào biểu tượng Paint",
+                "Di chuyển chuột ra mép màn hình",
+                "Nhấn nút nguồn màn hình",
+                "Rút phích cắm điện"
+              ],
+              "correctAnswer": "Nháy đúp chuột trái vào biểu tượng Paint",
+              "explanation": "Thao tác nháy đúp (nhấn nhanh hai lần nút trái chuột) vào biểu tượng giúp mở phần mềm hoặc tệp."
+            }
+          ]
+        },
+        {
+          "id": "g3-de-2",
+          "grade": 3,
+          "examNumber": 2,
+          "title": "Đề 2",
+          "subtitle": "Thông tin, giác quan và bàn phím",
+          "questions": [
+            {
+              "id": "g3-e2-q1",
+              "grade": 3,
+              "examId": "g3-de-2",
+              "topicId": "hardware",
+              "difficulty": "easy",
+              "question": "Nam nghe tiếng trống báo vào lớp. Bộ phận nào giúp Nam thu nhận âm thanh?",
+              "image": "/assets/devices/device-speakers.png",
+              "imageAlt": "Thu nhận thông tin âm thanh",
+              "options": ["Mắt.", "Tai.", "Tay.", "Chân."],
+              "correctAnswer": "Tai.",
+              "explanation": "Tai là cơ quan thính giác giúp con người thu nhận thông tin dạng âm thanh như tiếng trống trường."
+            },
+            {
+              "id": "g3-e2-q2",
+              "grade": 3,
+              "examId": "g3-de-2",
+              "topicId": "operations",
+              "difficulty": "easy",
+              "question": "Hai phím có gờ trên hàng phím cơ sở là cặp phím nào?",
+              "image": "/assets/devices/device-keyboard.png",
+              "imageAlt": "Hai phím có gờ trên hàng phím cơ sở",
+              "options": ["A và S.", "F và J.", "G và H.", "K và L."],
+              "correctAnswer": "F và J.",
+              "explanation": "Hai phím F và J có gờ nổi nhỏ để hai ngón tay trỏ nhận biết vị trí đặt đúng trên hàng phím cơ sở."
+            },
+            {
+              "id": "g3-e2-q3",
+              "grade": 3,
+              "examId": "g3-de-2",
+              "topicId": "hardware",
+              "difficulty": "easy",
+              "question": "Thiết bị nào dưới đây dùng để phát ra âm thanh khi em học hoặc nghe nhạc?",
+              "image": "/assets/devices/device-speakers.png",
+              "imageAlt": "Loa máy tính",
+              "options": [
+                "Bàn phím",
+                "Màn hình",
+                "Loa máy tính",
+                "Chuột máy tính"
+              ],
+              "correctAnswer": "Loa máy tính",
+              "explanation": "Loa máy tính là thiết bị ra dùng để truyền âm thanh từ máy tính ra ngoài."
+            },
+            {
+              "id": "g3-e2-q4",
+              "grade": 3,
+              "examId": "g3-de-2",
+              "topicId": "operations",
+              "difficulty": "easy",
+              "question": "Thiết bị nào dùng để gõ chữ, số và các kí hiệu vào máy tính?",
+              "image": "/assets/devices/device-keyboard.png",
+              "imageAlt": "Bàn phím máy tính",
+              "options": ["Bàn phím", "Loa", "Màn hình", "Máy chiếu"],
+              "correctAnswer": "Bàn phím",
+              "explanation": "Bàn phím là thiết bị vào giúp em nhập chữ, số và điều khiển bằng phím tắt."
+            },
+            {
+              "id": "g3-e2-q5",
+              "grade": 3,
+              "examId": "g3-de-2",
+              "topicId": "operations",
+              "difficulty": "medium",
+              "question": "Để gõ phím Space (phím cách) tạo khoảng trống giữa các từ, em nên dùng ngón tay nào?",
+              "image": "/assets/icons/topic-keyboard.png",
+              "imageAlt": "Gõ phím cách bằng ngón cái",
+              "options": ["Ngón cái", "Ngón út", "Ngón áp út", "Ngón giữa"],
+              "correctAnswer": "Ngón cái",
+              "explanation": "Theo quy tắc gõ bàn phím bằng 10 ngón, hai ngón cái phụ trách nhấn phím Space."
+            },
+            {
+              "id": "g3-e2-q6",
+              "grade": 3,
+              "examId": "g3-de-2",
+              "topicId": "operations",
+              "difficulty": "medium",
+              "question": "Hàng phím cơ sở trên bàn phím gồm các phím chữ nào ở tay trái và tay phải?",
+              "image": "/assets/devices/device-keyboard.png",
+              "imageAlt": "Hàng phím cơ sở",
+              "options": [
+                "A, S, D, F và J, K, L, ;",
+                "Q, W, E, R và U, I, O, P",
+                "Z, X, C, V và N, M, , , .",
+                "1, 2, 3, 4 và 7, 8, 9, 0"
+              ],
+              "correctAnswer": "A, S, D, F và J, K, L, ;",
+              "explanation": "Hàng phím cơ sở là hàng phím xuất phát, gồm các phím ASDF (bên trái) và JKL; (bên phải)."
+            },
+            {
+              "id": "g3-e2-q7",
+              "grade": 3,
+              "examId": "g3-de-2",
+              "topicId": "hardware",
+              "difficulty": "medium",
+              "question": "Khi xem bức tranh phong cảnh trên sách giáo khoa, em nhận được thông tin dạng nào là chính?",
+              "image": "/assets/icons/feature-target.png",
+              "imageAlt": "Thông tin dạng hình ảnh",
+              "options": [
+                "Thông tin dạng hình ảnh",
+                "Thông tin dạng âm thanh",
+                "Thông tin dạng mùi vị",
+                "Không phải thông tin"
+              ],
+              "correctAnswer": "Thông tin dạng hình ảnh",
+              "explanation": "Ba dạng thông tin thường gặp là chữ, âm thanh và hình ảnh; tranh ảnh cung cấp thông tin dạng hình ảnh."
+            },
+            {
+              "id": "g3-e2-q8",
+              "grade": 3,
+              "examId": "g3-de-2",
+              "topicId": "operations",
+              "difficulty": "medium",
+              "question": "Khi gõ văn bản bằng 10 ngón, để viết hoa liên tục nhiều chữ cái, em có thể bật phím nào?",
+              "image": "/assets/devices/device-keyboard.png",
+              "imageAlt": "Phím Caps Lock",
+              "options": [
+                "Phím Caps Lock",
+                "Phím Space",
+                "Phím Esc",
+                "Phím Backspace"
+              ],
+              "correctAnswer": "Phím Caps Lock",
+              "explanation": "Phím Caps Lock dùng để bật hoặc tắt chế độ gõ toàn bộ chữ in hoa."
+            }
+          ]
+        },
+        {
+          "id": "g3-de-3",
+          "grade": 3,
+          "examNumber": 3,
+          "title": "Đề 3",
+          "subtitle": "Sắp xếp thông tin và sơ đồ hình cây",
+          "questions": [
+            {
+              "id": "g3-e3-q1",
+              "grade": 3,
+              "examId": "g3-de-3",
+              "topicId": "operations",
+              "difficulty": "medium",
+              "question": "Sách ở thư viện được chia thành các ngăn Toán, Tiếng Việt và Truyện. Muốn tìm sách Toán nhanh nhất, em nên làm gì?",
+              "image": "/assets/icons/topic-keyboard.png",
+              "imageAlt": "Phân loại để tìm kiếm nhanh",
+              "options": [
+                "Tìm ngẫu nhiên ở mọi ngăn.",
+                "Đến ngăn Truyện.",
+                "Đến ngăn sách Toán.",
+                "Lấy một cuốn bất kì."
+              ],
+              "correctAnswer": "Đến ngăn sách Toán.",
+              "explanation": "Khi đồ vật đã được phân loại rõ ràng, tìm đúng vào nhóm/ngăn Toán sẽ nhanh và chính xác nhất."
+            },
+            {
+              "id": "g3-e3-q2",
+              "grade": 3,
+              "examId": "g3-de-3",
+              "topicId": "operations",
+              "difficulty": "medium",
+              "question": "Quan sát hình 2. Từ “TỦ SÁCH”, em đi theo nhánh nào để tìm sách Tiếng Việt?",
+              "image": "/assets/exams/g3-bookcase-tree.svg",
+              "imageAlt": "Hình 2. Sơ đồ hình cây của tủ sách",
+              "options": [
+                "TỦ SÁCH → TRUYỆN → CỔ TÍCH.",
+                "TỦ SÁCH → SÁCH HỌC → TIẾNG VIỆT.",
+                "TỦ SÁCH → TRUYỆN → TRUYỆN TRANH.",
+                "TỦ SÁCH → SÁCH HỌC → TOÁN."
+              ],
+              "correctAnswer": "TỦ SÁCH → SÁCH HỌC → TIẾNG VIỆT.",
+              "explanation": "Theo sơ đồ hình cây Hình 2, TIẾNG VIỆT nằm trong nhánh SÁCH HỌC của TỦ SÁCH."
+            },
+            {
+              "id": "g3-e3-q3",
+              "grade": 3,
+              "examId": "g3-de-3",
+              "topicId": "operations",
+              "difficulty": "medium",
+              "question": "Trong máy tính, biểu tượng chiếc cặp màu vàng chứa các tệp và thư mục con thường được gọi là gì?",
+              "image": "/assets/icons/topic-keyboard.png",
+              "imageAlt": "Thư mục máy tính",
+              "options": [
+                "Thư mục (Folder)",
+                "Màn hình nền",
+                "Trình duyệt web",
+                "Nút nguồn"
+              ],
+              "correctAnswer": "Thư mục (Folder)",
+              "explanation": "Thư mục (Folder) dùng để chứa các tệp và thư mục con giúp sắp xếp dữ liệu khoa học, dễ tìm."
+            },
+            {
+              "id": "g3-e3-q4",
+              "grade": 3,
+              "examId": "g3-de-3",
+              "topicId": "operations",
+              "difficulty": "easy",
+              "question": "Việc sắp xếp sách vở theo từng môn học trong cặp giúp em điều gì?",
+              "image": "/assets/icons/feature-chart.png",
+              "imageAlt": "Lợi ích của sắp xếp",
+              "options": [
+                "Tìm kiếm sách vở nhanh chóng và gọn gàng hơn",
+                "Làm cặp nặng hơn bình thường",
+                "Khó tìm được quyển sách cần dùng",
+                "Làm rách bìa sách"
+              ],
+              "correctAnswer": "Tìm kiếm sách vở nhanh chóng và gọn gàng hơn",
+              "explanation": "Phân loại và sắp xếp hợp lí giúp tiết kiệm thời gian tìm kiếm và giữ đồ dùng ngăn nắp."
+            },
+            {
+              "id": "g3-e3-q5",
+              "grade": 3,
+              "examId": "g3-de-3",
+              "topicId": "operations",
+              "difficulty": "medium",
+              "question": "Trong sơ đồ hình cây của thư mục trên máy tính, một thư mục mẹ có thể chứa những gì?",
+              "image": "/assets/exams/g3-bookcase-tree.svg",
+              "imageAlt": "Cấu trúc cây thư mục",
+              "options": [
+                "Chứa các thư mục con và các tệp",
+                "Chỉ chứa tối đa 1 tệp",
+                "Chỉ chứa dây điện",
+                "Không thể chứa thư mục khác"
+              ],
+              "correctAnswer": "Chứa các thư mục con và các tệp",
+              "explanation": "Cây thư mục phân cấp giúp một thư mục chứa nhiều thư mục con và các tệp bên trong."
+            },
+            {
+              "id": "g3-e3-q6",
+              "grade": 3,
+              "examId": "g3-de-3",
+              "topicId": "operations",
+              "difficulty": "easy",
+              "question": "Cửa hàng siêu thị xếp rau củ ở một khu, bánh kẹo ở một khu. Đó là cách làm gì?",
+              "image": "/assets/icons/feature-target.png",
+              "imageAlt": "Phân loại hàng hóa",
+              "options": [
+                "Phân loại và sắp xếp để dễ tìm",
+                "Trộn lẫn mọi thứ với nhau",
+                "Giấu hàng hóa đi",
+                "Xóa tên sản phẩm"
+              ],
+              "correctAnswer": "Phân loại và sắp xếp để dễ tìm",
+              "explanation": "Sắp xếp theo nhóm cùng loại giúp người mua và nhân viên tìm món hàng nhanh chóng."
+            },
+            {
+              "id": "g3-e3-q7",
+              "grade": 3,
+              "examId": "g3-de-3",
+              "topicId": "operations",
+              "difficulty": "hard",
+              "question": "Nếu em có nhiều ảnh chụp gia đình và ảnh chụp lớp học, cách sắp xếp nào trên máy tính là hợp lí nhất?",
+              "image": "/assets/icons/topic-keyboard.png",
+              "imageAlt": "Tổ chức thư mục ảnh",
+              "options": [
+                "Tạo thư mục Ảnh gồm hai thư mục con là Gia đình và Lớp học",
+                "Lưu lẫn lộn tất cả vào Thùng rác",
+                "Đổi tên tất cả ảnh thành giống hệt nhau",
+                "Xóa bớt ảnh cũ để khỏi phải sắp xếp"
+              ],
+              "correctAnswer": "Tạo thư mục Ảnh gồm hai thư mục con là Gia đình và Lớp học",
+              "explanation": "Chia thư mục cha thành các thư mục con theo chủ đề giúp quản lí và tìm lại ảnh rất dễ dàng."
+            },
+            {
+              "id": "g3-e3-q8",
+              "grade": 3,
+              "examId": "g3-de-3",
+              "topicId": "operations",
+              "difficulty": "medium",
+              "question": "Trong hộp dụng cụ học tập của em có bút chì, thước kẻ, tẩy. Nếu biểu diễn bằng sơ đồ hình cây, gốc của sơ đồ nên đặt tên là gì?",
+              "image": "/assets/exams/g3-bookcase-tree.svg",
+              "imageAlt": "Gốc sơ đồ hình cây",
+              "options": [
+                "Hộp dụng cụ học tập",
+                "Cục tẩy",
+                "Ngăn tủ bếp",
+                "Sách giáo khoa"
+              ],
+              "correctAnswer": "Hộp dụng cụ học tập",
+              "explanation": "Mục bao quát nhất chứa các thành phần bên dưới đóng vai trò là gốc của sơ đồ hình cây."
+            }
+          ]
+        },
+        {
+          "id": "g3-de-4",
+          "grade": 3,
+          "examNumber": 4,
+          "title": "Đề 4",
+          "subtitle": "Khám phá Internet và an toàn số",
+          "questions": [
+            {
+              "id": "g3-e4-q1",
+              "grade": 3,
+              "examId": "g3-de-4",
+              "topicId": "internet",
+              "difficulty": "easy",
+              "question": "Khi muốn xem thông tin khoa học trên Internet, em nên chọn cách nào?",
+              "image": "/assets/icons/topic-internet.png",
+              "imageAlt": "Xem thông tin phù hợp lứa tuổi",
+              "options": [
+                "Mở tất cả đường liên kết lạ.",
+                "Xem mọi nội dung không cần hỏi.",
+                "Chọn nội dung phù hợp với tuổi và nhờ người lớn hỗ trợ.",
+                "Chỉ xem video có tiêu đề giật gân."
+              ],
+              "correctAnswer": "Chọn nội dung phù hợp với tuổi và nhờ người lớn hỗ trợ.",
+              "explanation": "Học sinh tiểu học nên chọn các trang web thiếu nhi, khoa học phù hợp lứa tuổi và hỏi bố mẹ, thầy cô khi cần."
+            },
+            {
+              "id": "g3-e4-q2",
+              "grade": 3,
+              "examId": "g3-de-4",
+              "topicId": "internet",
+              "difficulty": "easy",
+              "question": "Biểu tượng quả địa cầu thường gợi nhắc đến nội dung nào khi dùng máy tính?",
+              "image": "/assets/icons/topic-internet.png",
+              "imageAlt": "Biểu tượng Internet",
+              "options": [
+                "Mạng Internet và thông tin toàn cầu",
+                "Tắt nguồn máy tính",
+                "Tăng âm lượng loa",
+                "Làm sạch bàn phím"
+              ],
+              "correctAnswer": "Mạng Internet và thông tin toàn cầu",
+              "explanation": "Internet là mạng máy tính kết nối toàn cầu, giúp em xem thông tin, học tập và trao đổi dữ liệu."
+            },
+            {
+              "id": "g3-e4-q3",
+              "grade": 3,
+              "examId": "g3-de-4",
+              "topicId": "internet",
+              "difficulty": "easy",
+              "question": "Để xem các trang web trên Internet, em cần mở loại phần mềm nào?",
+              "image": "/assets/devices/device-monitor.png",
+              "imageAlt": "Trình duyệt web",
+              "options": [
+                "Trình duyệt web (như Chrome, Edge)",
+                "Phần mềm vẽ Paint",
+                "Phần mềm tính toán Calculator",
+                "Loa máy tính"
+              ],
+              "correctAnswer": "Trình duyệt web (như Chrome, Edge)",
+              "explanation": "Trình duyệt web là phần mềm giúp truy cập và hiển thị nội dung các trang web trên Internet."
+            },
+            {
+              "id": "g3-e4-q4",
+              "grade": 3,
+              "examId": "g3-de-4",
+              "topicId": "internet",
+              "difficulty": "medium",
+              "question": "Trên trang web, khi đưa con trỏ chuột vào một dòng chữ hoặc hình ảnh và con trỏ biến thành hình bàn tay, đó là gì?",
+              "image": "/assets/icons/topic-internet.png",
+              "imageAlt": "Siêu liên kết trên trang web",
+              "options": [
+                "Liên kết (đường dẫn sang trang khác)",
+                "Lỗi hỏng màn hình",
+                "Nút tắt máy tính",
+                "Chuột bị hết pin"
+              ],
+              "correctAnswer": "Liên kết (đường dẫn sang trang khác)",
+              "explanation": "Con trỏ hình bàn tay báo hiệu đó là siêu liên kết; khi nháy chuột vào sẽ mở trang hoặc nội dung liên quan."
+            },
+            {
+              "id": "g3-e4-q5",
+              "grade": 3,
+              "examId": "g3-de-4",
+              "topicId": "internet",
+              "difficulty": "medium",
+              "question": "Thông tin trên trang web thường được trình bày dưới những dạng nào?",
+              "image": "/assets/icons/topic-internet.png",
+              "imageAlt": "Dạng thông tin trên trang web",
+              "options": [
+                "Chữ viết, hình ảnh, âm thanh và video",
+                "Chỉ có chữ viết đen trắng",
+                "Chỉ có âm thanh",
+                "Không có chữ viết"
+              ],
+              "correctAnswer": "Chữ viết, hình ảnh, âm thanh và video",
+              "explanation": "Trang web kết hợp nhiều dạng thông tin (đa phương tiện) gồm văn bản, hình ảnh, âm thanh và video."
+            },
+            {
+              "id": "g3-e4-q6",
+              "grade": 3,
+              "examId": "g3-de-4",
+              "topicId": "safety",
+              "difficulty": "easy",
+              "question": "Thông tin nào sau đây là thông tin cá nhân em cần giữ kín khi sử dụng Internet?",
+              "image": "/assets/icons/topic-security.png",
+              "imageAlt": "Bảo vệ thông tin cá nhân",
+              "options": [
+                "Địa chỉ nhà riêng, số điện thoại của bố mẹ và mật khẩu",
+                "Tên một loài hoa em thích",
+                "Thủ đô của Việt Nam",
+                "Tên môn học Tin học"
+              ],
+              "correctAnswer": "Địa chỉ nhà riêng, số điện thoại của bố mẹ và mật khẩu",
+              "explanation": "Địa chỉ nhà, số điện thoại, mật khẩu và ảnh riêng tư là thông tin cá nhân không được chia sẻ cho người lạ trên mạng."
+            },
+            {
+              "id": "g3-e4-q7",
+              "grade": 3,
+              "examId": "g3-de-4",
+              "topicId": "safety",
+              "difficulty": "medium",
+              "question": "Khi tay đang ướt, em có nên chạm vào ổ điện hoặc dây nguồn máy tính không?",
+              "image": "/assets/icons/topic-security.png",
+              "imageAlt": "An toàn điện",
+              "options": [
+                "Không, vì nước dẫn điện rất dễ gây điện giật nguy hiểm",
+                "Có, không sao cả",
+                "Chỉ cần chạm thật nhanh",
+                "Chạm bằng hai tay cùng lúc"
+              ],
+              "correctAnswer": "Không, vì nước dẫn điện rất dễ gây điện giật nguy hiểm",
+              "explanation": "Tuyệt đối không chạm vào dây nguồn hay ổ cắm điện khi tay ướt; luôn giữ khu vực máy tính khô ráo."
+            },
+            {
+              "id": "g3-e4-q8",
+              "grade": 3,
+              "examId": "g3-de-4",
+              "topicId": "safety",
+              "difficulty": "medium",
+              "question": "Nếu đang xem video học tập mà thấy hình ảnh hoặc lời nói không phù hợp, em nên làm gì?",
+              "image": "/assets/robots/robot-star.png",
+              "imageAlt": "Báo người lớn khi gặp nội dung xấu",
+              "options": [
+                "Tắt ngay trang đó và báo cho thầy cô hoặc bố mẹ biết",
+                "Xem tiếp xem có gì lạ nữa không",
+                "Gửi cho các bạn khác cùng xem",
+                "Bấm vào các nút quảng cáo bên dưới"
+              ],
+              "correctAnswer": "Tắt ngay trang đó và báo cho thầy cô hoặc bố mẹ biết",
+              "explanation": "Đóng ngay nội dung không phù hợp và thông báo cho người lớn đáng tin cậy là cách tự bảo vệ mình trên mạng."
+            }
+          ]
+        },
+        {
+          "id": "g3-de-5",
+          "grade": 3,
+          "examNumber": 5,
+          "title": "Đề 5",
+          "subtitle": "Tổng hợp kiến thức & giải quyết vấn đề",
+          "questions": [
+            {
+              "id": "g3-e5-q1",
+              "grade": 3,
+              "examId": "g3-de-5",
+              "topicId": "safety",
+              "difficulty": "easy",
+              "question": "Khi đèn dành cho người đi bộ chuyển sang màu xanh, em nên làm gì?",
+              "image": "/assets/icons/feature-target.png",
+              "imageAlt": "Thông tin và quyết định",
+              "options": [
+                "Qua đường đúng vạch khi thấy an toàn.",
+                "Chạy qua đường ở bất kì vị trí nào.",
+                "Đứng giữa đường để chờ bạn.",
+                "Nhắm mắt đi thật nhanh."
+              ],
+              "correctAnswer": "Qua đường đúng vạch khi thấy an toàn.",
+              "explanation": "Tiếp nhận tín hiệu đèn xanh và quan sát an toàn giúp em đưa ra quyết định qua đường đúng quy định."
+            },
+            {
+              "id": "g3-e5-q2",
+              "grade": 3,
+              "examId": "g3-de-5",
+              "topicId": "safety",
+              "difficulty": "easy",
+              "question": "Khi ngồi học với máy tính, khoảng cách hợp lí từ mắt đến màn hình là khoảng bao nhiêu?",
+              "image": "/assets/robots/robot-laptop.png",
+              "imageAlt": "Khoảng cách mắt và màn hình",
+              "options": [
+                "Khoảng 50 cm đến 80 cm",
+                "Sát màn hình khoảng 10 cm",
+                "Xa 3 mét",
+                "Nằm sấp xuống bàn để xem"
+              ],
+              "correctAnswer": "Khoảng 50 cm đến 80 cm",
+              "explanation": "Giữ khoảng cách 50–80 cm, ngồi thẳng lưng và để ánh sáng vừa đủ giúp bảo vệ mắt và cột sống."
+            },
+            {
+              "id": "g3-e5-q3",
+              "grade": 3,
+              "examId": "g3-de-5",
+              "topicId": "safety",
+              "difficulty": "medium",
+              "question": "Sau khi học xong với máy tính để bàn, em nên tắt máy như thế nào để bảo vệ máy?",
+              "image": "/assets/devices/device-monitor.png",
+              "imageAlt": "Tắt máy tính đúng cách",
+              "options": [
+                "Đóng các chương trình rồi chọn Shut down trên màn hình",
+                "Rút thẳng phích cắm điện ra ngay lập tức",
+                "Tắt màn hình là xong, để thân máy chạy cả ngày",
+                "Ấn mạnh nút nguồn cho tới khi sập hẳn"
+              ],
+              "correctAnswer": "Đóng các chương trình rồi chọn Shut down trên màn hình",
+              "explanation": "Tắt máy bằng lệnh Shut down giúp hệ điều hành lưu dữ liệu và ngắt phần cứng an toàn, tránh hư hỏng."
+            },
+            {
+              "id": "g3-e5-q4",
+              "grade": 3,
+              "examId": "g3-de-5",
+              "topicId": "internet",
+              "difficulty": "medium",
+              "question": "Việc nào sau đây em KHÔNG nên làm khi xem thông tin trên Internet?",
+              "image": "/assets/robots/robot-laptop.png",
+              "imageAlt": "Tránh quảng cáo lừa đảo",
+              "options": [
+                "Tự ý bấm vào quảng cáo trúng thưởng lạ",
+                "Tìm bài học Tin học theo hướng dẫn của thầy cô",
+                "Xem video khoa học thiếu nhi phù hợp lứa tuổi",
+                "Nhờ bố mẹ kiểm tra trang web mới"
+              ],
+              "correctAnswer": "Tự ý bấm vào quảng cáo trúng thưởng lạ",
+              "explanation": "Các quảng cáo trúng thưởng bất ngờ thường là bẫy lừa đảo hoặc dẫn tới trang web không an toàn."
+            },
+            {
+              "id": "g3-e5-q5",
+              "grade": 3,
+              "examId": "g3-de-5",
+              "topicId": "operations",
+              "difficulty": "medium",
+              "question": "Khi thực hiện công việc vệ sinh lớp học, việc chia thành các việc nhỏ (quét lớp, lau bảng, kê bàn ghế) mang lại lợi ích gì?",
+              "image": "/assets/icons/feature-chart.png",
+              "imageAlt": "Chia việc lớn thành việc nhỏ",
+              "options": [
+                "Giúp công việc rõ ràng, dễ phân công và hoàn thành nhanh hơn",
+                "Làm công việc trở nên rối hơn",
+                "Không ai biết phải làm gì",
+                "Mất thời gian gấp đôi"
+              ],
+              "correctAnswer": "Giúp công việc rõ ràng, dễ phân công và hoàn thành nhanh hơn",
+              "explanation": "Chia một việc lớn thành nhiều việc nhỏ giúp từng bước dễ thực hiện và dễ phân công hơn."
+            },
+            {
+              "id": "g3-e5-q6",
+              "grade": 3,
+              "examId": "g3-de-5",
+              "topicId": "operations",
+              "difficulty": "medium",
+              "question": "Trong quy tắc hằng ngày: “Nếu trời mưa thì em mang theo áo mưa”. Đây là cách diễn đạt dạng nào?",
+              "image": "/assets/icons/feature-gamepad.png",
+              "imageAlt": "Cấu trúc Nếu thì",
+              "options": [
+                "Cách nói có điều kiện (Nếu... thì...)",
+                "Một câu hát thiếu nhi",
+                "Tên một thiết bị phần cứng",
+                "Cách tắt máy tính"
+              ],
+              "correctAnswer": "Cách nói có điều kiện (Nếu... thì...)",
+              "explanation": "Việc mang áo mưa phụ thuộc vào điều kiện trời có mưa hay không, thể hiện tư duy điều kiện “Nếu... thì...”."
+            },
+            {
+              "id": "g3-e5-q7",
+              "grade": 3,
+              "examId": "g3-de-5",
+              "topicId": "hardware",
+              "difficulty": "easy",
+              "question": "Khi muốn nghe bài giảng tiếng Anh mà không làm ảnh hưởng đến các bạn ngồi cạnh ở phòng máy, em dùng thiết bị nào?",
+              "image": "/assets/devices/device-speakers.png",
+              "imageAlt": "Tai nghe học tập",
+              "options": ["Tai nghe", "Máy in", "Bàn phím", "Chuột"],
+              "correctAnswer": "Tai nghe",
+              "explanation": "Tai nghe giúp truyền âm thanh trực tiếp đến người nghe, giữ yên tĩnh cho mọi người xung quanh."
+            },
+            {
+              "id": "g3-e5-q8",
+              "grade": 3,
+              "examId": "g3-de-5",
+              "topicId": "operations",
+              "difficulty": "hard",
+              "question": "Để vẽ một ngôi nhà đơn giản theo đúng thứ tự, em nên thực hiện theo trình tự nào?",
+              "image": "/assets/icons/feature-target.png",
+              "imageAlt": "Thực hiện công việc theo từng bước",
+              "options": [
+                "Vẽ khung nhà, vẽ mái nhà, vẽ cửa rồi tô màu",
+                "Tô màu kín giấy trước khi vẽ hình",
+                "Cất bút màu đi rồi mới vẽ",
+                "Không cần thứ tự nào"
+              ],
+              "correctAnswer": "Vẽ khung nhà, vẽ mái nhà, vẽ cửa rồi tô màu",
+              "explanation": "Thực hiện công việc theo đúng trình tự từng bước giúp đạt kết quả đẹp và chính xác."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Khối 4",
+      "subtitle": "Phần cứng, phần mềm, Internet, tệp & trình chiếu",
+      "colorTheme": "green",
+      "icon": "/assets/icons/topic-keyboard.png",
+      "mascot": "/assets/students/student-girl.png",
+      "exams": [
+        {
+          "id": "g4-de-1",
+          "grade": 4,
+          "examNumber": 1,
+          "title": "Đề 1",
+          "subtitle": "Phần cứng, phần mềm & gõ bàn phím",
+          "questions": [
+            {
+              "id": "g4-e1-q1",
+              "grade": 4,
+              "examId": "g4-de-1",
+              "topicId": "hardware",
+              "difficulty": "easy",
+              "question": "Nhóm nào dưới đây chỉ gồm các thiết bị phần cứng của máy tính?",
+              "image": "/assets/icons/topic-hardware.png",
+              "imageAlt": "Thiết bị phần cứng máy tính",
+              "options": [
+                "Màn hình, bàn phím, chuột.",
+                "Màn hình, Paint, bàn phím.",
+                "PowerPoint, Paint, trình duyệt web.",
+                "Bàn phím, PowerPoint, chuột."
+              ],
+              "correctAnswer": "Màn hình, bàn phím, chuột.",
+              "explanation": "Màn hình, bàn phím, chuột đều là thiết bị vật lí (phần cứng); còn Paint, PowerPoint, trình duyệt web là phần mềm."
+            },
+            {
+              "id": "g4-e1-q2",
+              "grade": 4,
+              "examId": "g4-de-1",
+              "topicId": "operations",
+              "difficulty": "easy",
+              "question": "Lợi ích của việc gõ bàn phím đúng cách là gì?",
+              "image": "/assets/devices/device-keyboard.png",
+              "imageAlt": "Lợi ích gõ bàn phím đúng cách",
+              "options": [
+                "Không cần luyện tập mà vẫn gõ đúng.",
+                "Chỉ cần dùng một ngón tay.",
+                "Gõ chính xác hơn và hạn chế mỏi tay.",
+                "Phải nhìn bàn phím liên tục khi gõ."
+              ],
+              "correctAnswer": "Gõ chính xác hơn và hạn chế mỏi tay.",
+              "explanation": "Đặt tay đúng hàng phím và luyện gõ 10 ngón giúp gõ nhanh, chính xác hơn và tránh đau mỏi cổ tay, ngón tay."
+            },
+            {
+              "id": "g4-e1-q3",
+              "grade": 4,
+              "examId": "g4-de-1",
+              "topicId": "hardware",
+              "difficulty": "easy",
+              "question": "Trong máy tính, các thiết bị vật lí mà em có thể nhìn thấy và chạm vào được gọi là gì?",
+              "image": "/assets/icons/topic-hardware.png",
+              "imageAlt": "Khái niệm phần cứng",
+              "options": ["Phần cứng", "Phần mềm", "Trang web", "Tệp văn bản"],
+              "correctAnswer": "Phần cứng",
+              "explanation": "Phần cứng là toàn bộ các thiết bị vật lí tạo nên máy tính như màn hình, bàn phím, chuột, thân máy."
+            },
+            {
+              "id": "g4-e1-q4",
+              "grade": 4,
+              "examId": "g4-de-1",
+              "topicId": "hardware",
+              "difficulty": "easy",
+              "question": "Ví dụ nào sau đây là phần mềm máy tính?",
+              "image": "/assets/devices/device-monitor.png",
+              "imageAlt": "Phần mềm máy tính",
+              "options": [
+                "Phần mềm soạn thảo văn bản Word",
+                "Chuột máy tính",
+                "Bàn phím cơ",
+                "Màn hình LCD"
+              ],
+              "correctAnswer": "Phần mềm soạn thảo văn bản Word",
+              "explanation": "Word là chương trình chạy trên máy tính nên gọi là phần mềm; chuột, bàn phím, màn hình là phần cứng."
+            },
+            {
+              "id": "g4-e1-q5",
+              "grade": 4,
+              "examId": "g4-de-1",
+              "topicId": "hardware",
+              "difficulty": "medium",
+              "question": "Mối quan hệ giữa phần cứng và phần mềm của máy tính là gì?",
+              "image": "/assets/icons/topic-hardware.png",
+              "imageAlt": "Sự phối hợp phần cứng và phần mềm",
+              "options": [
+                "Cả hai cần phối hợp với nhau để máy tính hoạt động",
+                "Chỉ cần phần cứng, không cần phần mềm",
+                "Chỉ cần phần mềm, không cần phần cứng",
+                "Phần mềm dùng để lau sạch phần cứng"
+              ],
+              "correctAnswer": "Cả hai cần phối hợp với nhau để máy tính hoạt động",
+              "explanation": "Phần cứng là nền tảng vật lí, còn phần mềm điều khiển phần cứng thực hiện công việc. Thiếu một trong hai máy tính không hoạt động được."
+            },
+            {
+              "id": "g4-e1-q6",
+              "grade": 4,
+              "examId": "g4-de-1",
+              "topicId": "hardware",
+              "difficulty": "medium",
+              "question": "Hành động nào sau đây dễ làm hỏng phần cứng máy tính?",
+              "image": "/assets/devices/device-keyboard.png",
+              "imageAlt": "Bảo quản phần cứng máy tính",
+              "options": [
+                "Để nước đổ lên bàn phím khi máy đang hoạt động",
+                "Ngồi đúng tư thế khi gõ phím",
+                "Che chắn bụi cho máy sau khi dùng",
+                "Tắt máy đúng quy trình bằng Shut down"
+              ],
+              "correctAnswer": "Để nước đổ lên bàn phím khi máy đang hoạt động",
+              "explanation": "Nước có thể gây chập mạch, hỏng bàn phím và linh kiện bên trong máy tính."
+            },
+            {
+              "id": "g4-e1-q7",
+              "grade": 4,
+              "examId": "g4-de-1",
+              "topicId": "operations",
+              "difficulty": "medium",
+              "question": "Trên bàn phím, hàng phím chứa các phím Z, X, C, V, B, N, M được gọi là gì?",
+              "image": "/assets/devices/device-keyboard.png",
+              "imageAlt": "Hàng phím dưới",
+              "options": [
+                "Hàng phím dưới",
+                "Hàng phím số",
+                "Hàng phím trên",
+                "Hàng phím chức năng"
+              ],
+              "correctAnswer": "Hàng phím dưới",
+              "explanation": "Hàng phím dưới nằm ngay bên dưới hàng phím cơ sở và phía trên hàng phím chứa phím cách."
+            },
+            {
+              "id": "g4-e1-q8",
+              "grade": 4,
+              "examId": "g4-de-1",
+              "topicId": "hardware",
+              "difficulty": "hard",
+              "question": "Phần mềm nào dưới đây giúp em làm quen với lập trình trực quan bằng các khối lệnh?",
+              "image": "/assets/icons/feature-gamepad.png",
+              "imageAlt": "Lập trình trực quan Scratch",
+              "options": [
+                "Scratch",
+                "Máy tính bỏ túi (Calculator)",
+                "Paint",
+                "Notepad"
+              ],
+              "correctAnswer": "Scratch",
+              "explanation": "Scratch là phần mềm lập trình trực quan giúp học sinh tạo trò chơi, câu chuyện bằng cách ghép các khối lệnh."
+            }
+          ]
+        },
+        {
+          "id": "g4-de-2",
+          "grade": 4,
+          "examNumber": 2,
+          "title": "Đề 2",
+          "subtitle": "Thao tác tệp, thư mục & bản quyền",
+          "questions": [
+            {
+              "id": "g4-e2-q1",
+              "grade": 4,
+              "examId": "g4-de-2",
+              "topicId": "hardware",
+              "difficulty": "easy",
+              "question": "Với một phần mềm có bản quyền, em nên sử dụng khi nào?",
+              "image": "/assets/icons/topic-security.png",
+              "imageAlt": "Sử dụng phần mềm có bản quyền",
+              "options": [
+                "Khi tự ý sao chép từ máy của bạn.",
+                "Khi thấy được chia sẻ ở nơi bất kì.",
+                "Khi được phép sử dụng theo quy định về bản quyền.",
+                "Khi chưa biết ai là chủ sở hữu."
+              ],
+              "correctAnswer": "Khi được phép sử dụng theo quy định về bản quyền.",
+              "explanation": "Em chỉ nên cài đặt và dùng phần mềm có bản quyền khi được phép (miễn phí hợp pháp hoặc đã mua quyền sử dụng)."
+            },
+            {
+              "id": "g4-e2-q2",
+              "grade": 4,
+              "examId": "g4-de-2",
+              "topicId": "operations",
+              "difficulty": "easy",
+              "question": "Biểu tượng thư mục trên máy tính thường được dùng để làm gì?",
+              "image": "/assets/icons/topic-keyboard.png",
+              "imageAlt": "Chức năng của thư mục",
+              "options": [
+                "Dùng để điều chỉnh độ sáng màn hình.",
+                "Dùng để chứa và sắp xếp các tệp, thư mục con.",
+                "Dùng để tắt máy tính.",
+                "Dùng để điều khiển âm lượng."
+              ],
+              "correctAnswer": "Dùng để chứa và sắp xếp các tệp, thư mục con.",
+              "explanation": "Thư mục là nơi lưu trữ và phân loại các tệp, thư mục con giúp quản lí dữ liệu ngăn nắp."
+            },
+            {
+              "id": "g4-e2-q3",
+              "grade": 4,
+              "examId": "g4-de-2",
+              "topicId": "operations",
+              "difficulty": "easy",
+              "question": "Để tạo một thư mục mới nhanh chóng trong cửa sổ quản lí tệp của Windows, em nhấn tổ hợp phím hoặc nút nào?",
+              "image": "/assets/icons/topic-keyboard.png",
+              "imageAlt": "Tạo thư mục mới",
+              "options": [
+                "Nút New folder (hoặc nhấn Ctrl + Shift + N)",
+                "Nhấn nút tắt nguồn",
+                "Nhấn phím Delete",
+                "Nhấn phím F1"
+              ],
+              "correctAnswer": "Nút New folder (hoặc nhấn Ctrl + Shift + N)",
+              "explanation": "Em có thể chọn New folder trên thanh công cụ hoặc nhấn chuột phải chọn New → Folder để tạo thư mục mới."
+            },
+            {
+              "id": "g4-e2-q4",
+              "grade": 4,
+              "examId": "g4-de-2",
+              "topicId": "operations",
+              "difficulty": "medium",
+              "question": "Khi muốn di chuyển một tệp từ thư mục này sang thư mục khác (không giữ bản cũ ở chỗ cũ), em dùng cặp lệnh nào?",
+              "image": "/assets/icons/topic-keyboard.png",
+              "imageAlt": "Di chuyển tệp",
+              "options": [
+                "Cut và Paste (Ctrl + X rồi Ctrl + V)",
+                "Copy và Paste (Ctrl + C rồi Ctrl + V)",
+                "Delete và Rename",
+                "New và Save"
+              ],
+              "correctAnswer": "Cut và Paste (Ctrl + X rồi Ctrl + V)",
+              "explanation": "Cut (Ctrl + X) và Paste (Ctrl + V) dùng để di chuyển tệp/thư mục; Copy (Ctrl + C) dùng để sao chép thêm bản mới."
+            },
+            {
+              "id": "g4-e2-q5",
+              "grade": 4,
+              "examId": "g4-de-2",
+              "topicId": "operations",
+              "difficulty": "medium",
+              "question": "Để đổi tên một thư mục đang chọn trong Windows, em nháy chuột phải vào thư mục rồi chọn lệnh nào?",
+              "image": "/assets/devices/device-mouse.png",
+              "imageAlt": "Đổi tên thư mục",
+              "options": ["Rename", "Copy", "Delete", "Close"],
+              "correctAnswer": "Rename",
+              "explanation": "Lệnh Rename (hoặc phím F2) cho phép đặt lại tên mới cho tệp hoặc thư mục."
+            },
+            {
+              "id": "g4-e2-q6",
+              "grade": 4,
+              "examId": "g4-de-2",
+              "topicId": "operations",
+              "difficulty": "medium",
+              "question": "Khi muốn giữ nguyên tệp gốc ở thư mục cũ và tạo thêm một bản giống hệt ở thư mục mới, em dùng cặp lệnh nào?",
+              "image": "/assets/icons/topic-keyboard.png",
+              "imageAlt": "Sao chép tệp",
+              "options": [
+                "Copy và Paste (Ctrl + C rồi Ctrl + V)",
+                "Cut và Delete",
+                "Rename và Close",
+                "Shut down và Restart"
+              ],
+              "correctAnswer": "Copy và Paste (Ctrl + C rồi Ctrl + V)",
+              "explanation": "Sao chép (Copy + Paste) tạo thêm bản sao tại vị trí mới mà vẫn giữ lại tệp ở vị trí ban đầu."
+            },
+            {
+              "id": "g4-e2-q7",
+              "grade": 4,
+              "examId": "g4-de-2",
+              "topicId": "operations",
+              "difficulty": "hard",
+              "question": "Khi lỡ xóa nhầm một tệp trên máy tính, em có thể kiểm tra nơi nào để khôi phục lại tệp đó?",
+              "image": "/assets/icons/topic-hardware.png",
+              "imageAlt": "Thùng rác Recycle Bin",
+              "options": [
+                "Thùng rác (Recycle Bin)",
+                "Trình duyệt web",
+                "Loa máy tính",
+                "Bàn phím ảo"
+              ],
+              "correctAnswer": "Thùng rác (Recycle Bin)",
+              "explanation": "Tệp bị xóa thông thường sẽ được chuyển vào Recycle Bin; em có thể mở nó và chọn Restore để khôi phục."
+            },
+            {
+              "id": "g4-e2-q8",
+              "grade": 4,
+              "examId": "g4-de-2",
+              "topicId": "safety",
+              "difficulty": "medium",
+              "question": "Hành vi nào dưới đây vi phạm bản quyền phần mềm?",
+              "image": "/assets/icons/topic-security.png",
+              "imageAlt": "Tôn trọng bản quyền",
+              "options": [
+                "Tải và sử dụng phần mềm bẻ khóa trái phép",
+                "Dùng phần mềm miễn phí do tác giả cung cấp",
+                "Mua bản quyền phần mềm theo đúng quy định",
+                "Dùng phần mềm học tập được nhà trường cấp phép"
+              ],
+              "correctAnswer": "Tải và sử dụng phần mềm bẻ khóa trái phép",
+              "explanation": "Bẻ khóa hoặc dùng bản lậu không chỉ vi phạm bản quyền mà còn dễ khiến máy nhiễm virus."
+            }
+          ]
+        },
+        {
+          "id": "g4-de-3",
+          "grade": 4,
+          "examNumber": 3,
+          "title": "Đề 3",
+          "subtitle": "Thông tin trên trang web & tìm kiếm",
+          "questions": [
+            {
+              "id": "g4-e3-q1",
+              "grade": 4,
+              "examId": "g4-de-3",
+              "topicId": "internet",
+              "difficulty": "easy",
+              "question": "Một trang web có thể chứa những thành phần nào?",
+              "image": "/assets/icons/topic-internet.png",
+              "imageAlt": "Thành phần của trang web",
+              "options": [
+                "Chỉ có chữ viết.",
+                "Chỉ có hình ảnh.",
+                "Chỉ có âm thanh.",
+                "Văn bản, hình ảnh, âm thanh, video và siêu liên kết."
+              ],
+              "correctAnswer": "Văn bản, hình ảnh, âm thanh, video và siêu liên kết.",
+              "explanation": "Trang web thường chứa nhiều dạng thông tin kết hợp như văn bản, hình ảnh, âm thanh, video cùng các siêu liên kết."
+            },
+            {
+              "id": "g4-e3-q2",
+              "grade": 4,
+              "examId": "g4-de-3",
+              "topicId": "internet",
+              "difficulty": "easy",
+              "question": "Để tìm thông tin về di tích lịch sử Hải Phòng, từ khóa nào phù hợp?",
+              "image": "/assets/icons/feature-target.png",
+              "imageAlt": "Chọn từ khóa tìm kiếm",
+              "options": [
+                "Bài tập về nhà.",
+                "Di tích lịch sử Hải Phòng.",
+                "Tin học lớp 4.",
+                "Máy tính."
+              ],
+              "correctAnswer": "Di tích lịch sử Hải Phòng.",
+              "explanation": "Từ khóa cần ngắn gọn, nêu đúng đối tượng và nội dung cần tìm để máy tìm kiếm trả về kết quả chính xác."
+            },
+            {
+              "id": "g4-e3-q3",
+              "grade": 4,
+              "examId": "g4-de-3",
+              "topicId": "internet",
+              "difficulty": "easy",
+              "question": "Để tìm kiếm thông tin trên Internet bằng máy tìm kiếm (như Google), em cần nhập gì vào ô tìm kiếm?",
+              "image": "/assets/devices/device-monitor.png",
+              "imageAlt": "Ô tìm kiếm trên Google",
+              "options": [
+                "Từ khóa ngắn gọn, đúng nội dung cần tìm",
+                "Mật khẩu tài khoản cá nhân",
+                "Tên của cả lớp học",
+                "Một dấu chấm duy nhất"
+              ],
+              "correctAnswer": "Từ khóa ngắn gọn, đúng nội dung cần tìm",
+              "explanation": "Từ khóa chính xác giúp máy tìm kiếm trả về các trang web phù hợp nhất với nhu cầu học tập của em."
+            },
+            {
+              "id": "g4-e3-q4",
+              "grade": 4,
+              "examId": "g4-de-3",
+              "topicId": "internet",
+              "difficulty": "easy",
+              "question": "Công cụ nào dưới đây là máy tìm kiếm thông tin phổ biến trên Internet?",
+              "image": "/assets/icons/topic-internet.png",
+              "imageAlt": "Máy tìm kiếm thông tin",
+              "options": ["Google (google.com)", "Paint", "Unikey", "WordPad"],
+              "correctAnswer": "Google (google.com)",
+              "explanation": "Google là máy tìm kiếm giúp tra cứu thông tin, hình ảnh, tài liệu học tập trên Internet."
+            },
+            {
+              "id": "g4-e3-q5",
+              "grade": 4,
+              "examId": "g4-de-3",
+              "topicId": "internet",
+              "difficulty": "medium",
+              "question": "Khi tìm thông tin về \"vòng đời của bướm\" cho môn Khoa học, từ khóa nào giúp tìm nhanh và đúng nhất?",
+              "image": "/assets/icons/feature-target.png",
+              "imageAlt": "Tìm kiếm tài liệu môn Khoa học",
+              "options": [
+                "vòng đời của bướm lớp 4",
+                "con vật bay đẹp",
+                "bài tập hôm nay",
+                "hình ảnh đẹp"
+              ],
+              "correctAnswer": "vòng đời của bướm lớp 4",
+              "explanation": "Từ khóa cụ thể kèm đối tượng và cấp học giúp kết quả tìm kiếm sát với bài học hơn."
+            },
+            {
+              "id": "g4-e3-q6",
+              "grade": 4,
+              "examId": "g4-de-3",
+              "topicId": "internet",
+              "difficulty": "medium",
+              "question": "Khi muốn tìm riêng hình ảnh về \"danh lam thắng cảnh Việt Nam\" trên máy tìm kiếm, em chọn mục nào?",
+              "image": "/assets/icons/topic-internet.png",
+              "imageAlt": "Bộ lọc Hình ảnh",
+              "options": [
+                "Mục Hình ảnh (Images)",
+                "Mục Bản đồ (Maps)",
+                "Mục Mua sắm",
+                "Nút Tải lại trang"
+              ],
+              "correctAnswer": "Mục Hình ảnh (Images)",
+              "explanation": "Bộ lọc Hình ảnh (Images) trên máy tìm kiếm giúp lọc chỉ hiển thị các bức ảnh liên quan đến từ khóa."
+            },
+            {
+              "id": "g4-e3-q7",
+              "grade": 4,
+              "examId": "g4-de-3",
+              "topicId": "internet",
+              "difficulty": "hard",
+              "question": "Khi sử dụng hình ảnh hoặc bài viết tìm được trên Internet vào bài trình chiếu của em, em nên làm gì?",
+              "image": "/assets/icons/feature-chart.png",
+              "imageAlt": "Ghi nguồn khi sử dụng tư liệu",
+              "options": [
+                "Ghi rõ nguồn hoặc tên tác giả nếu biết",
+                "Xóa tên tác giả đi",
+                "Nói rằng mình tự chụp tất cả",
+                "Không cần kiểm tra nội dung"
+              ],
+              "correctAnswer": "Ghi rõ nguồn hoặc tên tác giả nếu biết",
+              "explanation": "Ghi nguồn trích dẫn thể hiện sự trung thực và tôn trọng công sức, bản quyền của tác giả."
+            },
+            {
+              "id": "g4-e3-q8",
+              "grade": 4,
+              "examId": "g4-de-3",
+              "topicId": "internet",
+              "difficulty": "medium",
+              "question": "Trên kết quả tìm kiếm của Google, mỗi dòng chữ màu xanh có gạch chân khi di chuột vào là gì?",
+              "image": "/assets/icons/topic-internet.png",
+              "imageAlt": "Liên kết kết quả tìm kiếm",
+              "options": [
+                "Siêu liên kết dẫn đến trang web chứa thông tin",
+                "Nút tắt trình duyệt",
+                "Tên tệp virus",
+                "Nút xóa lịch sử"
+              ],
+              "correctAnswer": "Siêu liên kết dẫn đến trang web chứa thông tin",
+              "explanation": "Nháy chuột vào tiêu đề kết quả (siêu liên kết) sẽ mở trang web chi tiết chứa thông tin đó."
+            }
+          ]
+        },
+        {
+          "id": "g4-de-4",
+          "grade": 4,
+          "examNumber": 4,
+          "title": "Đề 4",
+          "subtitle": "Bài trình chiếu & soạn thảo văn bản",
+          "questions": [
+            {
+              "id": "g4-e4-q1",
+              "grade": 4,
+              "examId": "g4-de-4",
+              "topicId": "operations",
+              "difficulty": "medium",
+              "question": "Khi chuẩn bị trang chiếu giới thiệu trường em, cách trình bày nào giúp người xem dễ theo dõi?",
+              "image": "/assets/devices/device-monitor.png",
+              "imageAlt": "Trình bày trang chiếu rõ ràng",
+              "options": [
+                "Dùng nhiều kiểu chữ và màu sắc bất kì.",
+                "Viết toàn bộ nội dung bằng chữ rất nhỏ.",
+                "Chọn màu chữ gần giống màu nền.",
+                "Nêu ý chính ngắn gọn, trình bày rõ ràng."
+              ],
+              "correctAnswer": "Nêu ý chính ngắn gọn, trình bày rõ ràng.",
+              "explanation": "Trang chiếu cần trình bày các ý chính súc tích, cỡ chữ đủ lớn và màu chữ tương phản tốt với nền."
+            },
+            {
+              "id": "g4-e4-q2",
+              "grade": 4,
+              "examId": "g4-de-4",
+              "topicId": "operations",
+              "difficulty": "easy",
+              "question": "Trong soạn thảo văn bản Word, phím nào dùng để xuống dòng và tạo đoạn mới?",
+              "image": "/assets/devices/device-keyboard.png",
+              "imageAlt": "Phím Enter",
+              "options": ["Phím Enter", "Phím Shift", "Phím Esc", "Phím Tab"],
+              "correctAnswer": "Phím Enter",
+              "explanation": "Phím Enter dùng để kết thúc đoạn văn bản hiện tại và chuyển con trỏ xuống dòng mới."
+            },
+            {
+              "id": "g4-e4-q3",
+              "grade": 4,
+              "examId": "g4-de-4",
+              "topicId": "operations",
+              "difficulty": "medium",
+              "question": "Để xóa kí tự nằm ngay bên trái con trỏ soạn thảo, em nhấn phím nào?",
+              "image": "/assets/devices/device-keyboard.png",
+              "imageAlt": "Phím Backspace",
+              "options": ["Backspace", "Enter", "Caps Lock", "Space"],
+              "correctAnswer": "Backspace",
+              "explanation": "Phím Backspace xóa kí tự bên trái con trỏ soạn thảo, còn phím Delete xóa kí tự bên phải."
+            },
+            {
+              "id": "g4-e4-q4",
+              "grade": 4,
+              "examId": "g4-de-4",
+              "topicId": "operations",
+              "difficulty": "hard",
+              "question": "Khi gõ tiếng Việt theo kiểu Telex bằng phần mềm Unikey, để gõ được chữ \"ă\", em gõ phím nào?",
+              "image": "/assets/devices/device-keyboard.png",
+              "imageAlt": "Quy tắc gõ Telex",
+              "options": [
+                "a và w (aw)",
+                "a và a (aa)",
+                "a và s (as)",
+                "a và f (af)"
+              ],
+              "correctAnswer": "a và w (aw)",
+              "explanation": "Theo quy tắc gõ Telex: aw cho chữ ă, aa cho chữ â, ow cho chữ ơ, uw cho chữ ư."
+            },
+            {
+              "id": "g4-e4-q5",
+              "grade": 4,
+              "examId": "g4-de-4",
+              "topicId": "operations",
+              "difficulty": "easy",
+              "question": "Trong phần mềm PowerPoint, mỗi trang trong bài trình chiếu được gọi là gì?",
+              "image": "/assets/devices/device-monitor.png",
+              "imageAlt": "Trang chiếu Slide",
+              "options": [
+                "Trang chiếu (Slide)",
+                "Thư mục (Folder)",
+                "Hàng phím",
+                "Trang tính"
+              ],
+              "correctAnswer": "Trang chiếu (Slide)",
+              "explanation": "Một bài trình chiếu PowerPoint gồm nhiều trang chiếu (Slide) nối tiếp nhau."
+            },
+            {
+              "id": "g4-e4-q6",
+              "grade": 4,
+              "examId": "g4-de-4",
+              "topicId": "operations",
+              "difficulty": "medium",
+              "question": "Trong PowerPoint, để thêm một trang chiếu mới, em sử dụng nút lệnh nào?",
+              "image": "/assets/icons/feature-chart.png",
+              "imageAlt": "Thêm trang chiếu mới",
+              "options": ["New Slide", "Delete", "Font Color", "Zoom"],
+              "correctAnswer": "New Slide",
+              "explanation": "Nút New Slide (hoặc tổ hợp phím Ctrl + M) dùng để tạo thêm trang chiếu mới cho bài trình chiếu."
+            },
+            {
+              "id": "g4-e4-q7",
+              "grade": 4,
+              "examId": "g4-de-4",
+              "topicId": "operations",
+              "difficulty": "medium",
+              "question": "Khi gõ tiếng Việt theo kiểu Telex, các phím s, f, r, x, j lần lượt tương ứng với các dấu thanh nào?",
+              "image": "/assets/devices/device-keyboard.png",
+              "imageAlt": "Dấu thanh trong kiểu gõ Telex",
+              "options": [
+                "Sắc, huyền, hỏi, ngã, nặng",
+                "Huyền, sắc, ngã, hỏi, nặng",
+                "Nặng, ngã, hỏi, huyền, sắc",
+                "Sắc, hỏi, huyền, nặng, ngã"
+              ],
+              "correctAnswer": "Sắc, huyền, hỏi, ngã, nặng",
+              "explanation": "Quy tắc dấu thanh Telex: s = sắc, f = huyền, r = hỏi, x = ngã, j = nặng."
+            },
+            {
+              "id": "g4-e4-q8",
+              "grade": 4,
+              "examId": "g4-de-4",
+              "topicId": "operations",
+              "difficulty": "medium",
+              "question": "Để chèn một tệp hình ảnh đã lưu trên máy tính vào trang chiếu PowerPoint, em vào thẻ Insert rồi chọn mục nào?",
+              "image": "/assets/icons/topic-hardware.png",
+              "imageAlt": "Chèn ảnh vào trang chiếu",
+              "options": ["Pictures", "Audio", "Shapes", "Transition"],
+              "correctAnswer": "Pictures",
+              "explanation": "Trong thẻ Insert của PowerPoint, nút Pictures dùng để chọn và chèn tệp ảnh từ máy tính vào trang chiếu."
+            }
+          ]
+        },
+        {
+          "id": "g4-de-5",
+          "grade": 4,
+          "examNumber": 5,
+          "title": "Đề 5",
+          "subtitle": "An toàn số, giao tiếp văn minh & tổng hợp",
+          "questions": [
+            {
+              "id": "g4-e5-q1",
+              "grade": 4,
+              "examId": "g4-de-5",
+              "topicId": "safety",
+              "difficulty": "medium",
+              "question": "Khi vô tình mở trang web có nội dung đáng sợ, không phù hợp lứa tuổi, em nên làm gì?",
+              "image": "/assets/icons/topic-security.png",
+              "imageAlt": "Ứng xử khi gặp trang web xấu",
+              "options": [
+                "Đóng trang và báo cho thầy cô hoặc người lớn.",
+                "Tiếp tục xem vì tò mò.",
+                "Gửi đường liên kết cho các bạn.",
+                "Làm theo mọi lời hướng dẫn trên trang."
+              ],
+              "correctAnswer": "Đóng trang và báo cho thầy cô hoặc người lớn.",
+              "explanation": "Khi gặp nội dung không phù hợp hoặc đáng sợ, hãy đóng trang ngay và nhờ người lớn kiểm tra, hỗ trợ."
+            },
+            {
+              "id": "g4-e5-q2",
+              "grade": 4,
+              "examId": "g4-de-5",
+              "topicId": "safety",
+              "difficulty": "easy",
+              "question": "Khi đặt mật khẩu cho tài khoản học tập trực tuyến, em nên làm gì?",
+              "image": "/assets/icons/topic-security.png",
+              "imageAlt": "Đặt mật khẩu an toàn",
+              "options": [
+                "Giữ bí mật và đặt đủ mạnh (gồm chữ hoa, chữ thường, số)",
+                "Đặt thật dễ đoán như 123456",
+                "Viết công khai lên bảng lớp",
+                "Chia sẻ cho cả bạn mới quen trên mạng"
+              ],
+              "correctAnswer": "Giữ bí mật và đặt đủ mạnh (gồm chữ hoa, chữ thường, số)",
+              "explanation": "Mật khẩu mạnh và được giữ bí mật giúp bảo vệ tài khoản học tập khỏi bị người khác xâm nhập."
+            },
+            {
+              "id": "g4-e5-q3",
+              "grade": 4,
+              "examId": "g4-de-5",
+              "topicId": "safety",
+              "difficulty": "easy",
+              "question": "Khi người lạ trên mạng nhắn tin làm quen và hỏi trường học, giờ tan học của em, em nên làm gì?",
+              "image": "/assets/robots/robot-laptop.png",
+              "imageAlt": "An toàn với người lạ trên mạng",
+              "options": [
+                "Không trả lời, không cung cấp thông tin và báo cho bố mẹ",
+                "Trả lời thật chi tiết để kết bạn",
+                "Gửi ảnh chụp trước cổng trường",
+                "Hẹn gặp trực tiếp ngoài đời"
+              ],
+              "correctAnswer": "Không trả lời, không cung cấp thông tin và báo cho bố mẹ",
+              "explanation": "Tuyệt đối không cung cấp thông tin cá nhân hay hẹn gặp người chỉ quen biết qua mạng."
+            },
+            {
+              "id": "g4-e5-q4",
+              "grade": 4,
+              "examId": "g4-de-5",
+              "topicId": "safety",
+              "difficulty": "medium",
+              "question": "Hành vi nào thể hiện giao tiếp văn minh, lịch sự trên môi trường mạng?",
+              "image": "/assets/icons/feature-trophy.png",
+              "imageAlt": "Giao tiếp văn minh",
+              "options": [
+                "Dùng lời lẽ tôn trọng, viết tiếng Việt rõ ràng khi trao đổi học tập",
+                "Viết toàn chữ in hoa để quát mắng bạn",
+                "Chê bai ngoại hình bạn khác trong nhóm lớp",
+                "Gửi tin nhắn rác liên tục làm phiền mọi người"
+              ],
+              "correctAnswer": "Dùng lời lẽ tôn trọng, viết tiếng Việt rõ ràng khi trao đổi học tập",
+              "explanation": "Trên môi trường mạng cũng cần lịch sự, tôn trọng bạn bè và thầy cô như khi giao tiếp trực tiếp."
+            },
+            {
+              "id": "g4-e5-q5",
+              "grade": 4,
+              "examId": "g4-de-5",
+              "topicId": "safety",
+              "difficulty": "medium",
+              "question": "Để bảo vệ mắt khi học trực tuyến hoặc ôn bài trên máy tính, em nên nghỉ giải lao như thế nào?",
+              "image": "/assets/devices/device-monitor.png",
+              "imageAlt": "Bảo vệ mắt khi dùng máy tính",
+              "options": [
+                "Cứ khoảng 20–30 phút nên nhìn ra xa hoặc đứng dậy vận động nhẹ",
+                "Ngồi nhìn liên tục 3 tiếng không chớp mắt",
+                "Tắt hết đèn trong phòng cho tối hẳn",
+                "Tăng độ sáng màn hình lên mức cao nhất"
+              ],
+              "correctAnswer": "Cứ khoảng 20–30 phút nên nhìn ra xa hoặc đứng dậy vận động nhẹ",
+              "explanation": "Cho mắt nghỉ ngơi định kì bằng cách nhìn ra xa và vận động nhẹ giúp giảm mỏi mắt và tránh cận thị."
+            },
+            {
+              "id": "g4-e5-q6",
+              "grade": 4,
+              "examId": "g4-de-5",
+              "topicId": "safety",
+              "difficulty": "hard",
+              "question": "Khi sử dụng máy tính chung ở phòng Tin học của trường, trước khi rời đi em nên làm gì nếu đã đăng nhập tài khoản học tập?",
+              "image": "/assets/icons/topic-security.png",
+              "imageAlt": "Đăng xuất trên máy tính chung",
+              "options": [
+                "Đăng xuất (Sign out) khỏi tài khoản của mình",
+                "Lưu lại mật khẩu cho người sau dùng chung",
+                "Tắt trình duyệt mà không đăng xuất",
+                "Xóa hết biểu tượng trên màn hình"
+              ],
+              "correctAnswer": "Đăng xuất (Sign out) khỏi tài khoản của mình",
+              "explanation": "Trên máy tính dùng chung, luôn đăng xuất khỏi tài khoản cá nhân để người sử dụng sau không truy cập nhầm vào dữ liệu của em."
+            },
+            {
+              "id": "g4-e5-q7",
+              "grade": 4,
+              "examId": "g4-de-5",
+              "topicId": "operations",
+              "difficulty": "medium",
+              "question": "Trong phần mềm soạn thảo hoặc trình chiếu, nút chữ B (Bold) có tác dụng gì đối với đoạn chữ đang chọn?",
+              "image": "/assets/icons/feature-target.png",
+              "imageAlt": "Định dạng chữ in đậm",
+              "options": [
+                "Làm chữ in đậm lên",
+                "Xóa toàn bộ đoạn chữ",
+                "Đổi chữ thành hình ảnh",
+                "Thu nhỏ cửa sổ"
+              ],
+              "correctAnswer": "Làm chữ in đậm lên",
+              "explanation": "Nút B (Bold) dùng để in đậm tiêu đề hoặc từ khóa quan trọng giúp người đọc chú ý."
+            },
+            {
+              "id": "g4-e5-q8",
+              "grade": 4,
+              "examId": "g4-de-5",
+              "topicId": "hardware",
+              "difficulty": "medium",
+              "question": "Để máy tính chạy phần mềm vẽ Paint hoặc gõ văn bản Word, máy tính bắt buộc phải có phần mềm nền tảng nào?",
+              "image": "/assets/icons/topic-hardware.png",
+              "imageAlt": "Hệ điều hành trên máy tính",
+              "options": [
+                "Hệ điều hành (như Windows)",
+                "Phần mềm trò chơi đua xe",
+                "Máy in màu",
+                "Loa Bluetooth"
+              ],
+              "correctAnswer": "Hệ điều hành (như Windows)",
+              "explanation": "Hệ điều hành là phần mềm hệ thống quản lí phần cứng và tạo môi trường để các phần mềm ứng dụng hoạt động."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Khối 5",
+      "subtitle": "Sản phẩm số, website, cây thư mục, soạn thảo & Scratch",
+      "colorTheme": "orange",
+      "icon": "/assets/icons/topic-internet.png",
+      "mascot": "/assets/students/student-boy-trophy.png",
+      "exams": [
+        {
+          "id": "g5-de-1",
+          "grade": 5,
+          "examNumber": 1,
+          "title": "Đề 1",
+          "subtitle": "Máy tính, sản phẩm số & bản quyền",
+          "questions": [
+            {
+              "id": "g5-e1-q1",
+              "grade": 5,
+              "examId": "g5-de-1",
+              "topicId": "hardware",
+              "difficulty": "easy",
+              "question": "Việc làm nào thể hiện em sử dụng máy tính để tạo ra sản phẩm số?",
+              "image": "/assets/robots/robot-laptop.png",
+              "imageAlt": "Tạo sản phẩm số bằng máy tính",
+              "options": [
+                "Gấp tấm thiệp giấy màu.",
+                "Thiết kế thiệp chúc mừng bằng phần mềm.",
+                "Vẽ tranh bằng bút chì trên giấy.",
+                "Làm mô hình bằng mảnh bìa."
+              ],
+              "correctAnswer": "Thiết kế thiệp chúc mừng bằng phần mềm.",
+              "explanation": "Sản phẩm số là sản phẩm được tạo ra và lưu trữ trên thiết bị số như thiệp điện tử, bài trình chiếu, văn bản, video."
+            },
+            {
+              "id": "g5-e1-q2",
+              "grade": 5,
+              "examId": "g5-de-1",
+              "topicId": "safety",
+              "difficulty": "easy",
+              "question": "Lan muốn sử dụng ảnh của người khác trong bài giới thiệu. Cách làm nào phù hợp?",
+              "image": "/assets/icons/feature-chart.png",
+              "imageAlt": "Bản quyền nội dung thông tin",
+              "options": [
+                "Tự nhận ảnh đó do mình chụp.",
+                "Xóa tên tác giả trước khi dùng.",
+                "Sử dụng khi được phép và ghi rõ nguồn ảnh.",
+                "Đăng lại ảnh mà không cần ghi nguồn."
+              ],
+              "correctAnswer": "Sử dụng khi được phép và ghi rõ nguồn ảnh.",
+              "explanation": "Khi dùng ảnh hoặc nội dung của người khác, cần xin phép/tuân theo điều khoản sử dụng và ghi rõ nguồn tác giả."
+            },
+            {
+              "id": "g5-e1-q3",
+              "grade": 5,
+              "examId": "g5-de-1",
+              "topicId": "hardware",
+              "difficulty": "easy",
+              "question": "Thiết bị nào sau đây dùng để lưu trữ dữ liệu nhỏ gọn và dễ dàng mang theo?",
+              "image": "/assets/icons/topic-hardware.png",
+              "imageAlt": "Thiết bị nhớ USB",
+              "options": [
+                "USB (ổ đĩa flash)",
+                "Loa máy tính",
+                "Chuột có dây",
+                "Màn hình"
+              ],
+              "correctAnswer": "USB (ổ đĩa flash)",
+              "explanation": "USB là thiết bị nhớ ngoài nhỏ gọn giúp lưu trữ và trao đổi dữ liệu giữa các máy tính."
+            },
+            {
+              "id": "g5-e1-q4",
+              "grade": 5,
+              "examId": "g5-de-1",
+              "topicId": "hardware",
+              "difficulty": "medium",
+              "question": "Phần mềm nào giúp em tạo các bài trình chiếu có chữ, hình ảnh và hiệu ứng?",
+              "image": "/assets/devices/device-monitor.png",
+              "imageAlt": "Phần mềm trình chiếu",
+              "options": [
+                "PowerPoint",
+                "Unikey",
+                "Paint",
+                "Trình quản lí tệp"
+              ],
+              "correctAnswer": "PowerPoint",
+              "explanation": "PowerPoint là phần mềm trình chiếu giúp tạo các trang chiếu (slide) sinh động để thuyết trình."
+            },
+            {
+              "id": "g5-e1-q5",
+              "grade": 5,
+              "examId": "g5-de-1",
+              "topicId": "hardware",
+              "difficulty": "medium",
+              "question": "Nhóm phần mềm nào quản lí toàn bộ hoạt động của phần cứng và là nền tảng cho các phần mềm khác chạy?",
+              "image": "/assets/icons/topic-hardware.png",
+              "imageAlt": "Hệ điều hành",
+              "options": [
+                "Hệ điều hành (ví dụ: Windows)",
+                "Phần mềm vẽ tranh",
+                "Phần mềm trò chơi",
+                "Phần mềm gõ tiếng Việt"
+              ],
+              "correctAnswer": "Hệ điều hành (ví dụ: Windows)",
+              "explanation": "Hệ điều hành quản lí phần cứng và kết nối để các phần mềm ứng dụng có thể hoạt động trên máy tính."
+            },
+            {
+              "id": "g5-e1-q6",
+              "grade": 5,
+              "examId": "g5-de-1",
+              "topicId": "hardware",
+              "difficulty": "hard",
+              "question": "Khi sử dụng phần mềm có bản quyền miễn phí hoặc thương mại, điều nào sau đây là đúng?",
+              "image": "/assets/icons/feature-chart.png",
+              "imageAlt": "Tôn trọng bản quyền phần mềm",
+              "options": [
+                "Tôn trọng điều khoản sử dụng của tác giả phần mềm",
+                "Tự ý bẻ khóa phần mềm trả phí để dùng",
+                "Xóa tên tác giả để nhận là của mình",
+                "Sao chép lậu để bán lại"
+              ],
+              "correctAnswer": "Tôn trọng điều khoản sử dụng của tác giả phần mềm",
+              "explanation": "Tôn trọng bản quyền phần mềm là chấp hành đúng quy định sử dụng của tác giả, không bẻ khóa hay sao chép trái phép."
+            },
+            {
+              "id": "g5-e1-q7",
+              "grade": 5,
+              "examId": "g5-de-1",
+              "topicId": "hardware",
+              "difficulty": "medium",
+              "question": "Trong giờ học Âm nhạc hoặc Mĩ thuật, máy tính giúp em làm được việc nào sau đây hiệu quả?",
+              "image": "/assets/icons/feature-gamepad.png",
+              "imageAlt": "Ứng dụng máy tính trong học tập",
+              "options": [
+                "Nghe bản nhạc mẫu, vẽ tranh và thiết kế sản phẩm số",
+                "Thay thế hoàn toàn việc tập thể dục ngoài sân",
+                "Tự nấu bữa trưa cho cả lớp",
+                "Quét dọn sân trường"
+              ],
+              "correctAnswer": "Nghe bản nhạc mẫu, vẽ tranh và thiết kế sản phẩm số",
+              "explanation": "Máy tính hỗ trợ học tập, tìm kiếm tư liệu và sáng tạo các sản phẩm số phục vụ nhiều môn học."
+            },
+            {
+              "id": "g5-e1-q8",
+              "grade": 5,
+              "examId": "g5-de-1",
+              "topicId": "safety",
+              "difficulty": "medium",
+              "question": "Nội dung số nào dưới đây được phép chia sẻ công khai lên nhóm lớp?",
+              "image": "/assets/icons/feature-trophy.png",
+              "imageAlt": "Chia sẻ nội dung hợp pháp",
+              "options": [
+                "Tài liệu học tập do chính em tự soạn hoặc đã xin phép tác giả",
+                "Bài văn của bạn khác nhưng ghi tên mình",
+                "Số điện thoại và mật khẩu của thầy cô",
+                "Hình ảnh chụp lén bạn cùng lớp"
+              ],
+              "correctAnswer": "Tài liệu học tập do chính em tự soạn hoặc đã xin phép tác giả",
+              "explanation": "Chỉ chia sẻ nội dung mình sở hữu hoặc được phép, đồng thời tôn trọng quyền riêng tư của người khác."
+            }
+          ]
+        },
+        {
+          "id": "g5-de-2",
+          "grade": 5,
+          "examNumber": 2,
+          "title": "Đề 2",
+          "subtitle": "Tìm kiếm trên website & thông tin số",
+          "questions": [
+            {
+              "id": "g5-e2-q1",
+              "grade": 5,
+              "examId": "g5-de-2",
+              "topicId": "internet",
+              "difficulty": "easy",
+              "question": "Khi mở website thư viện trường và muốn tìm mục “Giờ mở cửa”, em nên dùng công cụ nào trên website?",
+              "image": "/assets/icons/topic-internet.png",
+              "imageAlt": "Tìm kiếm trên website",
+              "options": [
+                "Ô tìm kiếm trên website.",
+                "Nút đóng cửa sổ trình duyệt.",
+                "Nút thu nhỏ cửa sổ.",
+                "Nút chỉnh âm lượng máy tính."
+              ],
+              "correctAnswer": "Ô tìm kiếm trên website.",
+              "explanation": "Hầu hết các website đều có ô tìm kiếm (biểu tượng kính lúp) giúp tìm nhanh bài viết hoặc mục thông tin bên trong website đó."
+            },
+            {
+              "id": "g5-e2-q2",
+              "grade": 5,
+              "examId": "g5-de-2",
+              "topicId": "internet",
+              "difficulty": "easy",
+              "question": "Trước khi tìm thông tin để giải quyết một bài học, em cần làm gì?",
+              "image": "/assets/icons/feature-target.png",
+              "imageAlt": "Xác định nhu cầu thông tin",
+              "options": [
+                "Chọn ngay kết quả đầu tiên mà không đọc.",
+                "Xác định mình cần tìm thông tin gì.",
+                "Chỉ nhìn hình minh họa.",
+                "Tìm bằng một từ không liên quan."
+              ],
+              "correctAnswer": "Xác định mình cần tìm thông tin gì.",
+              "explanation": "Xác định rõ mục tiêu và thông tin cần tìm giúp đặt từ khóa đúng và chọn lọc kết quả nhanh hơn."
+            },
+            {
+              "id": "g5-e2-q3",
+              "grade": 5,
+              "examId": "g5-de-2",
+              "topicId": "internet",
+              "difficulty": "easy",
+              "question": "Để lưu một bức ảnh hữu ích từ trang web về máy tính phục vụ bài học, em nháy chuột phải vào ảnh và chọn lệnh nào?",
+              "image": "/assets/devices/device-mouse.png",
+              "imageAlt": "Lưu hình ảnh từ trang web",
+              "options": [
+                "Save image as... (Lưu hình ảnh thành...)",
+                "Close tab (Đóng thẻ)",
+                "Print (In trang)",
+                "Back (Quay lại)"
+              ],
+              "correctAnswer": "Save image as... (Lưu hình ảnh thành...)",
+              "explanation": "Lệnh Save image as... cho phép chọn thư mục trên máy tính để lưu hình ảnh về sử dụng."
+            },
+            {
+              "id": "g5-e2-q4",
+              "grade": 5,
+              "examId": "g5-de-2",
+              "topicId": "internet",
+              "difficulty": "medium",
+              "question": "Nếu tìm được một thông tin lạ trên mạng xã hội chưa rõ đúng sai, em nên làm gì?",
+              "image": "/assets/icons/topic-internet.png",
+              "imageAlt": "Kiểm chứng thông tin trên mạng",
+              "options": [
+                "Kiểm tra từ các nguồn chính thống hoặc hỏi thầy cô, bố mẹ",
+                "Chia sẻ ngay cho bạn bè cùng tin",
+                "Tin ngay vì thấy nhiều lượt thích",
+                "Bình luận thêm thông tin chưa kiểm chứng"
+              ],
+              "correctAnswer": "Kiểm tra từ các nguồn chính thống hoặc hỏi thầy cô, bố mẹ",
+              "explanation": "Không phải mọi thông tin trên Internet đều chính xác; em cần đối chiếu với nguồn tin cậy như sách giáo khoa, báo chính thống hoặc hỏi người lớn."
+            },
+            {
+              "id": "g5-e2-q5",
+              "grade": 5,
+              "examId": "g5-de-2",
+              "topicId": "internet",
+              "difficulty": "medium",
+              "question": "Trên trình duyệt web, nút có biểu tượng mũi tên cong xoay tròn dùng để làm gì?",
+              "image": "/assets/devices/device-monitor.png",
+              "imageAlt": "Tải lại trang web",
+              "options": [
+                "Tải lại trang web hiện tại (Reload/Refresh)",
+                "Xóa lịch sử trình duyệt",
+                "Tắt máy tính",
+                "Lưu mật khẩu"
+              ],
+              "correctAnswer": "Tải lại trang web hiện tại (Reload/Refresh)",
+              "explanation": "Biểu tượng mũi tên xoay tròn dùng để tải lại trang web khi trang bị chậm hoặc cần cập nhật nội dung mới."
+            },
+            {
+              "id": "g5-e2-q6",
+              "grade": 5,
+              "examId": "g5-de-2",
+              "topicId": "internet",
+              "difficulty": "hard",
+              "question": "Khi dùng cụm từ trong ngoặc kép (ví dụ: \"Tin học lớp 5 Kết nối tri thức\") trên máy tìm kiếm, kết quả sẽ như thế nào?",
+              "image": "/assets/icons/feature-target.png",
+              "imageAlt": "Tìm kiếm chính xác bằng ngoặc kép",
+              "options": [
+                "Ưu tiên các trang chứa đúng cụm từ đó theo đúng thứ tự",
+                "Tìm các trang không có từ nào giống vậy",
+                "Chỉ tìm được video",
+                "Tự động dịch sang tiếng Anh"
+              ],
+              "correctAnswer": "Ưu tiên các trang chứa đúng cụm từ đó theo đúng thứ tự",
+              "explanation": "Đặt cụm từ trong dấu ngoặc kép giúp máy tìm kiếm lọc chính xác hơn đúng chuỗi từ cần tìm."
+            },
+            {
+              "id": "g5-e2-q7",
+              "grade": 5,
+              "examId": "g5-de-2",
+              "topicId": "internet",
+              "difficulty": "hard",
+              "question": "Địa chỉ trang web bắt đầu bằng \"https://\" với biểu tượng ổ khóa có ý nghĩa gì?",
+              "image": "/assets/icons/topic-security.png",
+              "imageAlt": "Kết nối HTTPS an toàn",
+              "options": [
+                "Kết nối giữa trình duyệt và trang web được mã hóa an toàn hơn",
+                "Trang web đó hoàn toàn không cần Internet",
+                "Trang web chỉ mở được vào ban đêm",
+                "Trang web cho phép tải mọi phần mềm miễn phí"
+              ],
+              "correctAnswer": "Kết nối giữa trình duyệt và trang web được mã hóa an toàn hơn",
+              "explanation": "Giao thức HTTPS giúp mã hóa dữ liệu trao đổi, bảo vệ thông tin tốt hơn so với HTTP thông thường."
+            },
+            {
+              "id": "g5-e2-q8",
+              "grade": 5,
+              "examId": "g5-de-2",
+              "topicId": "internet",
+              "difficulty": "medium",
+              "question": "Khi cần quay lại trang web vừa xem ngay trước đó trên trình duyệt, em nháy vào nút nào?",
+              "image": "/assets/icons/topic-internet.png",
+              "imageAlt": "Nút Back trên trình duyệt",
+              "options": [
+                "Nút mũi tên quay lại (Back)",
+                "Nút dấu cộng (+) mở thẻ mới",
+                "Nút dấu nhân (X) đóng cửa sổ",
+                "Nút thu nhỏ"
+              ],
+              "correctAnswer": "Nút mũi tên quay lại (Back)",
+              "explanation": "Nút Back (mũi tên trỏ sang trái) trên thanh công cụ trình duyệt đưa em trở về trang đã xem trước đó."
+            }
+          ]
+        },
+        {
+          "id": "g5-de-3",
+          "grade": 5,
+          "examNumber": 3,
+          "title": "Đề 3",
+          "subtitle": "Cây thư mục & định dạng văn bản",
+          "questions": [
+            {
+              "id": "g5-e3-q1",
+              "grade": 5,
+              "examId": "g5-de-3",
+              "topicId": "operations",
+              "difficulty": "easy",
+              "question": "Quan sát hình 1. Nhận xét nào sau đây là đúng?",
+              "image": "/assets/exams/g5-folder-tree.svg",
+              "imageAlt": "Hình 1. Một phần cây thư mục",
+              "options": [
+                "HINH_ANH là thư mục cha của TIN_HOC_5.",
+                "TIN_HOC_5 là một tệp hình ảnh.",
+                "Hai thư mục không có quan hệ với nhau.",
+                "TIN_HOC_5 là thư mục cha của HINH_ANH."
+              ],
+              "correctAnswer": "TIN_HOC_5 là thư mục cha của HINH_ANH.",
+              "explanation": "Trong cây thư mục Hình 1, HINH_ANH nằm thụt vào bên dưới TIN_HOC_5 nên TIN_HOC_5 là thư mục cha chứa thư mục con HINH_ANH."
+            },
+            {
+              "id": "g5-e3-q2",
+              "grade": 5,
+              "examId": "g5-de-3",
+              "topicId": "operations",
+              "difficulty": "easy",
+              "question": "Trong phần mềm soạn thảo, để làm tiêu đề in đậm và căn giữa, em nên làm gì?",
+              "image": "/assets/devices/device-monitor.png",
+              "imageAlt": "Định dạng tiêu đề văn bản",
+              "options": [
+                "Chọn tiêu đề rồi dùng Bold và Center.",
+                "Chọn tiêu đề rồi dùng Italic và căn trái.",
+                "Chọn tiêu đề rồi dùng Underline và căn phải.",
+                "Chỉ tăng độ phóng đại màn hình."
+              ],
+              "correctAnswer": "Chọn tiêu đề rồi dùng Bold và Center.",
+              "explanation": "Bôi đen đoạn tiêu đề, sau đó nhấn nút Bold (B) để in đậm và Center để căn giữa trang."
+            },
+            {
+              "id": "g5-e3-q3",
+              "grade": 5,
+              "examId": "g5-de-3",
+              "topicId": "operations",
+              "difficulty": "easy",
+              "question": "Để lưu nhanh văn bản đang soạn thảo trong Word hoặc PowerPoint, em có thể nhấn tổ hợp phím nào?",
+              "image": "/assets/devices/device-keyboard.png",
+              "imageAlt": "Phím tắt lưu văn bản",
+              "options": ["Ctrl + S", "Ctrl + P", "Ctrl + B", "Ctrl + Z"],
+              "correctAnswer": "Ctrl + S",
+              "explanation": "Ctrl + S là phím tắt chuẩn (Save) giúp lưu tệp nhanh chóng để tránh mất dữ liệu."
+            },
+            {
+              "id": "g5-e3-q4",
+              "grade": 5,
+              "examId": "g5-de-3",
+              "topicId": "operations",
+              "difficulty": "medium",
+              "question": "Nếu lỡ tay xóa nhầm một đoạn chữ khi đang soạn thảo, tổ hợp phím nào giúp em hoàn tác (quay lại bước trước)?",
+              "image": "/assets/icons/topic-keyboard.png",
+              "imageAlt": "Hoàn tác Ctrl + Z",
+              "options": ["Ctrl + Z", "Ctrl + C", "Ctrl + X", "Ctrl + A"],
+              "correctAnswer": "Ctrl + Z",
+              "explanation": "Ctrl + Z (Undo) giúp hủy thao tác vừa thực hiện để khôi phục lại nội dung trước đó."
+            },
+            {
+              "id": "g5-e3-q5",
+              "grade": 5,
+              "examId": "g5-de-3",
+              "topicId": "operations",
+              "difficulty": "medium",
+              "question": "Khi đặt tên cho tệp và thư mục học tập, cách đặt tên nào là hợp lí nhất?",
+              "image": "/assets/icons/topic-keyboard.png",
+              "imageAlt": "Đặt tên tệp gợi nhớ",
+              "options": [
+                "Đặt tên ngắn gọn, gợi nhớ đúng nội dung bên trong",
+                "Đặt tên toàn số ngẫu nhiên như 1234567",
+                "Đặt tất cả tệp trùng tên nhau trong cùng một thư mục",
+                "Đặt tên chứa kí tự đặc biệt không hợp lệ như / \\ : *"
+              ],
+              "correctAnswer": "Đặt tên ngắn gọn, gợi nhớ đúng nội dung bên trong",
+              "explanation": "Đặt tên gợi nhớ đúng nội dung (ví dụ: BaiTapTinHoc_Tuan5) giúp em dễ dàng tìm kiếm và quản lí tệp."
+            },
+            {
+              "id": "g5-e3-q6",
+              "grade": 5,
+              "examId": "g5-de-3",
+              "topicId": "operations",
+              "difficulty": "medium",
+              "question": "Để căn đều hai lề (Justify) cho các đoạn văn bản dài trong thông báo hoặc bài viết, em chọn lệnh nào?",
+              "image": "/assets/devices/device-monitor.png",
+              "imageAlt": "Căn lề đoạn văn bản",
+              "options": [
+                "Justify (căn đều hai bên)",
+                "Align Left (căn trái)",
+                "Font Size (cỡ chữ)",
+                "Strikethrough (gạch ngang)"
+              ],
+              "correctAnswer": "Justify (căn đều hai bên)",
+              "explanation": "Căn đều hai bên (Justify) giúp lề trái và lề phải của đoạn văn bản thẳng hàng, đẹp mắt."
+            },
+            {
+              "id": "g5-e3-q7",
+              "grade": 5,
+              "examId": "g5-de-3",
+              "topicId": "operations",
+              "difficulty": "medium",
+              "question": "Trên cây thư mục Windows, tệp có phần mở rộng `.docx` thường là tệp được tạo từ phần mềm nào?",
+              "image": "/assets/icons/topic-keyboard.png",
+              "imageAlt": "Phần mở rộng tệp văn bản",
+              "options": [
+                "Phần mềm soạn thảo văn bản Microsoft Word",
+                "Phần mềm nghe nhạc",
+                "Phần mềm vẽ Paint",
+                "Trình duyệt web"
+              ],
+              "correctAnswer": "Phần mềm soạn thảo văn bản Microsoft Word",
+              "explanation": "Tệp văn bản Word có phần mở rộng chuẩn là `.docx` (còn PowerPoint là `.pptx`, ảnh thường là `.png` hoặc `.jpg`)."
+            },
+            {
+              "id": "g5-e3-q8",
+              "grade": 5,
+              "examId": "g5-de-3",
+              "topicId": "operations",
+              "difficulty": "hard",
+              "question": "Trong phần mềm PowerPoint, để bắt đầu trình chiếu từ trang đầu tiên bằng bàn phím, em nhấn phím nào?",
+              "image": "/assets/devices/device-monitor.png",
+              "imageAlt": "Trình chiếu PowerPoint",
+              "options": ["Phím F5", "Phím Tab", "Phím Caps Lock", "Phím Home"],
+              "correctAnswer": "Phím F5",
+              "explanation": "Phím F5 khởi chạy chế độ trình chiếu (Slide Show) từ trang đầu tiên trong PowerPoint."
+            }
+          ]
+        },
+        {
+          "id": "g5-de-4",
+          "grade": 5,
+          "examNumber": 4,
+          "title": "Đề 4",
+          "subtitle": "Thực hành văn bản & an toàn mạng",
+          "questions": [
+            {
+              "id": "g5-e4-q1",
+              "grade": 5,
+              "examId": "g5-de-4",
+              "topicId": "operations",
+              "difficulty": "medium",
+              "question": "Khi soạn thông báo có ảnh minh họa mà ảnh che một phần chữ, em nên làm gì?",
+              "image": "/assets/devices/device-monitor.png",
+              "imageAlt": "Điều chỉnh bố trí ảnh và chữ",
+              "options": [
+                "Xóa toàn bộ chữ, chỉ giữ ảnh.",
+                "Tăng ảnh để che thêm chữ.",
+                "Đổi màu chữ giống màu nền.",
+                "Điều chỉnh vị trí và kích thước ảnh để dễ đọc."
+              ],
+              "correctAnswer": "Điều chỉnh vị trí và kích thước ảnh để dễ đọc.",
+              "explanation": "Cần thu gọn kích thước ảnh, đặt chế độ ngắt dòng (Wrap Text) và bố trí vị trí hợp lí để ảnh minh họa không che khuất chữ."
+            },
+            {
+              "id": "g5-e4-q2",
+              "grade": 5,
+              "examId": "g5-de-4",
+              "topicId": "safety",
+              "difficulty": "easy",
+              "question": "Cách nào giúp phòng tránh phần mềm độc hại (virus) cho máy tính?",
+              "image": "/assets/icons/topic-security.png",
+              "imageAlt": "Phòng tránh virus máy tính",
+              "options": [
+                "Không tải tệp hay bấm vào đường link từ nguồn không tin cậy",
+                "Tắt hết phần mềm diệt virus trên máy",
+                "Mở mọi tệp đính kèm từ người lạ gửi",
+                "Cắm USB lạ mà không kiểm tra"
+              ],
+              "correctAnswer": "Không tải tệp hay bấm vào đường link từ nguồn không tin cậy",
+              "explanation": "Virus và mã độc thường lây lan qua các đường link giả mạo hoặc tệp tải về từ trang web không rõ nguồn gốc."
+            },
+            {
+              "id": "g5-e4-q3",
+              "grade": 5,
+              "examId": "g5-de-4",
+              "topicId": "safety",
+              "difficulty": "medium",
+              "question": "Nếu thấy một bạn bị trêu chọc, nói xấu trên nhóm lớp trực tuyến (bắt nạt qua mạng), em nên làm gì?",
+              "image": "/assets/robots/robot-star.png",
+              "imageAlt": "Phòng chống bắt nạt qua mạng",
+              "options": [
+                "Không hùa theo, động viên bạn và báo cho thầy cô hoặc bố mẹ",
+                "Chia sẻ thêm để nhiều người xem",
+                "Bình luận trêu chọc thêm",
+                "Im lặng và thả biểu tượng cười"
+              ],
+              "correctAnswer": "Không hùa theo, động viên bạn và báo cho thầy cô hoặc bố mẹ",
+              "explanation": "Không tiếp tay cho bắt nạt qua mạng; hãy bảo vệ bạn bè và tìm sự hỗ trợ từ thầy cô, gia đình."
+            },
+            {
+              "id": "g5-e4-q4",
+              "grade": 5,
+              "examId": "g5-de-4",
+              "topicId": "safety",
+              "difficulty": "medium",
+              "question": "Trong các mật khẩu sau, mật khẩu nào có độ an toàn cao nhất?",
+              "image": "/assets/icons/topic-security.png",
+              "imageAlt": "Mật khẩu mạnh",
+              "options": ["HocTin5@2026!", "12345678", "nguyenvana", "password"],
+              "correctAnswer": "HocTin5@2026!",
+              "explanation": "Mật khẩu mạnh kết hợp chữ hoa, chữ thường, chữ số và kí tự đặc biệt, đồng thời không dùng chuỗi quá phổ biến."
+            },
+            {
+              "id": "g5-e4-q5",
+              "grade": 5,
+              "examId": "g5-de-4",
+              "topicId": "safety",
+              "difficulty": "hard",
+              "question": "Vì sao không nên dùng chung một mật khẩu cho tất cả các tài khoản khác nhau?",
+              "image": "/assets/icons/topic-security.png",
+              "imageAlt": "Bảo vệ nhiều tài khoản",
+              "options": [
+                "Nếu lộ một tài khoản, kẻ xấu có thể đăng nhập được các tài khoản còn lại",
+                "Máy tính không cho phép đặt giống nhau",
+                "Đặt khác nhau giúp máy chạy nhanh hơn",
+                "Đặt giống nhau sẽ làm hỏng bàn phím"
+              ],
+              "correctAnswer": "Nếu lộ một tài khoản, kẻ xấu có thể đăng nhập được các tài khoản còn lại",
+              "explanation": "Dùng mật khẩu riêng biệt cho các tài khoản quan trọng giúp giảm rủi ro mất toàn bộ tài khoản nếu một nơi bị lộ."
+            },
+            {
+              "id": "g5-e4-q6",
+              "grade": 5,
+              "examId": "g5-de-4",
+              "topicId": "safety",
+              "difficulty": "hard",
+              "question": "Trước khi đăng ảnh chụp cùng bạn bè lên mạng, việc làm văn minh và tôn trọng quyền riêng tư là gì?",
+              "image": "/assets/icons/feature-trophy.png",
+              "imageAlt": "Tôn trọng quyền riêng tư",
+              "options": [
+                "Hỏi ý kiến của các bạn trong ảnh và được bố mẹ đồng ý",
+                "Đăng ngay không cần hỏi ai",
+                "Gắn thêm thông tin địa chỉ nhà của bạn",
+                "Chọn ảnh xấu của bạn để trêu đùa"
+              ],
+              "correctAnswer": "Hỏi ý kiến của các bạn trong ảnh và được bố mẹ đồng ý",
+              "explanation": "Tôn trọng quyền riêng tư của người khác bằng cách xin phép trước khi đăng ảnh hoặc thông tin liên quan đến họ."
+            },
+            {
+              "id": "g5-e4-q7",
+              "grade": 5,
+              "examId": "g5-de-4",
+              "topicId": "operations",
+              "difficulty": "medium",
+              "question": "Trong phần mềm soạn thảo Word, tổ hợp phím Ctrl + A có tác dụng gì?",
+              "image": "/assets/devices/device-keyboard.png",
+              "imageAlt": "Chọn toàn bộ văn bản",
+              "options": [
+                "Chọn (bôi đen) toàn bộ nội dung văn bản",
+                "Lưu tệp văn bản",
+                "Đóng phần mềm Word",
+                "In văn bản ra giấy"
+              ],
+              "correctAnswer": "Chọn (bôi đen) toàn bộ nội dung văn bản",
+              "explanation": "Tổ hợp Ctrl + A (Select All) giúp chọn nhanh toàn bộ nội dung trong tài liệu để định dạng hoặc sao chép."
+            },
+            {
+              "id": "g5-e4-q8",
+              "grade": 5,
+              "examId": "g5-de-4",
+              "topicId": "operations",
+              "difficulty": "medium",
+              "question": "Khi muốn thay đổi kích thước ảnh trong Word mà vẫn giữ đúng tỉ lệ chiều dài và chiều rộng của ảnh, em kéo thả vị trí nào?",
+              "image": "/assets/devices/device-mouse.png",
+              "imageAlt": "Giữ tỉ lệ ảnh khi thay đổi kích thước",
+              "options": [
+                "Các nút tròn ở bốn góc của khung ảnh",
+                "Nút tròn ở chính giữa cạnh trên",
+                "Nút tròn ở chính giữa cạnh trái",
+                "Thanh cuộn bên phải màn hình"
+              ],
+              "correctAnswer": "Các nút tròn ở bốn góc của khung ảnh",
+              "explanation": "Kéo thả từ bốn góc giúp ảnh phóng to hoặc thu nhỏ đồng đều mà không bị méo hình."
+            }
+          ]
+        },
+        {
+          "id": "g5-de-5",
+          "grade": 5,
+          "examNumber": 5,
+          "title": "Đề 5",
+          "subtitle": "Giải quyết vấn đề & lập trình Scratch",
+          "questions": [
+            {
+              "id": "g5-e5-q1",
+              "grade": 5,
+              "examId": "g5-de-5",
+              "topicId": "internet",
+              "difficulty": "medium",
+              "question": "Nhóm em muốn chọn cây trồng ở sân trường nhiều nắng. Cách tìm thông tin nào hợp lí?",
+              "image": "/assets/icons/feature-target.png",
+              "imageAlt": "So sánh thông tin để chọn giải pháp",
+              "options": [
+                "Chỉ xem ảnh cây mà không đọc thông tin.",
+                "Tìm nhu cầu ánh sáng, nước rồi so sánh các loại cây.",
+                "Chọn cây có tên ngắn nhất.",
+                "Chỉ hỏi một bạn rồi quyết định."
+              ],
+              "correctAnswer": "Tìm nhu cầu ánh sáng, nước rồi so sánh các loại cây.",
+              "explanation": "Tìm hiểu đặc điểm sinh trưởng (ánh sáng, nước) rồi so sánh các phương án giúp lựa chọn giải pháp phù hợp với điều kiện thực tế."
+            },
+            {
+              "id": "g5-e5-q2",
+              "grade": 5,
+              "examId": "g5-de-5",
+              "topicId": "hardware",
+              "difficulty": "hard",
+              "question": "Trong phần mềm Scratch, vùng hiển thị nhân vật di chuyển và thực hiện kịch bản được gọi là gì?",
+              "image": "/assets/icons/feature-gamepad.png",
+              "imageAlt": "Sân khấu Scratch",
+              "options": [
+                "Sân khấu (Stage)",
+                "Thùng rác",
+                "Thanh công thức",
+                "Thư mục gốc"
+              ],
+              "correctAnswer": "Sân khấu (Stage)",
+              "explanation": "Trong Scratch, Sân khấu (Stage) là nơi các nhân vật xuất hiện và thực hiện các lệnh lập trình."
+            },
+            {
+              "id": "g5-e5-q3",
+              "grade": 5,
+              "examId": "g5-de-5",
+              "topicId": "operations",
+              "difficulty": "hard",
+              "question": "Trong Scratch, nhóm khối lệnh nào giúp nhân vật lặp đi lặp lại một hành động nhiều lần?",
+              "image": "/assets/icons/feature-gamepad.png",
+              "imageAlt": "Khối lệnh lặp trong Scratch",
+              "options": [
+                "Nhóm Điều khiển (Control) với khối Lặp lại (Repeat / Forever)",
+                "Nhóm Âm thanh (Sound)",
+                "Nhóm Cảm biến (Sensing)",
+                "Nhóm Biến số (Variables)"
+              ],
+              "correctAnswer": "Nhóm Điều khiển (Control) với khối Lặp lại (Repeat / Forever)",
+              "explanation": "Khối lệnh Lặp lại (Repeat) hoặc Liên tục (Forever) thuộc nhóm Điều khiển (Control) giúp thực hiện hành động nhiều lần."
+            },
+            {
+              "id": "g5-e5-q4",
+              "grade": 5,
+              "examId": "g5-de-5",
+              "topicId": "operations",
+              "difficulty": "medium",
+              "question": "Trong Scratch, khối lệnh có biểu tượng lá cờ xanh (“Khi bấm vào lá cờ xanh”) thuộc nhóm nào và dùng để làm gì?",
+              "image": "/assets/icons/feature-gamepad.png",
+              "imageAlt": "Sự kiện bắt đầu chương trình Scratch",
+              "options": [
+                "Nhóm Sự kiện (Events), dùng để khởi chạy kịch bản khi bắt đầu",
+                "Nhóm Chuyển động (Motion), dùng để xóa nhân vật",
+                "Nhóm Phép toán (Operators), dùng để cộng hai số",
+                "Nhóm Âm thanh (Sound), dùng để tắt loa"
+              ],
+              "correctAnswer": "Nhóm Sự kiện (Events), dùng để khởi chạy kịch bản khi bắt đầu",
+              "explanation": "Khối lệnh Khi bấm vào lá cờ xanh thuộc nhóm Sự kiện, thường đặt ở đầu chương trình để bắt đầu chạy."
+            },
+            {
+              "id": "g5-e5-q5",
+              "grade": 5,
+              "examId": "g5-de-5",
+              "topicId": "operations",
+              "difficulty": "medium",
+              "question": "Để nhân vật trong Scratch di chuyển tiến lên một số bước, em sử dụng khối lệnh thuộc nhóm nào?",
+              "image": "/assets/icons/feature-gamepad.png",
+              "imageAlt": "Nhóm lệnh Chuyển động Scratch",
+              "options": [
+                "Chuyển động (Motion)",
+                "Hiển thị (Looks)",
+                "Âm thanh (Sound)",
+                "Biến số (Variables)"
+              ],
+              "correctAnswer": "Chuyển động (Motion)",
+              "explanation": "Nhóm Chuyển động (Motion, màu xanh dương) chứa các lệnh di chuyển, xoay hướng và đi tới vị trí cho nhân vật."
+            },
+            {
+              "id": "g5-e5-q6",
+              "grade": 5,
+              "examId": "g5-de-5",
+              "topicId": "operations",
+              "difficulty": "medium",
+              "question": "Để nhân vật nói câu “Xin chào!” trên sân khấu Scratch, em dùng lệnh trong nhóm nào?",
+              "image": "/assets/robots/robot-star.png",
+              "imageAlt": "Nhóm lệnh Hiển thị Scratch",
+              "options": [
+                "Hiển thị (Looks)",
+                "Chuyển động (Motion)",
+                "Phép toán (Operators)",
+                "Cảm biến (Sensing)"
+              ],
+              "correctAnswer": "Hiển thị (Looks)",
+              "explanation": "Nhóm Hiển thị (Looks, màu tím) chứa các khối lệnh nói, suy nghĩ, đổi trang phục và ẩn/hiện nhân vật."
+            },
+            {
+              "id": "g5-e5-q7",
+              "grade": 5,
+              "examId": "g5-de-5",
+              "topicId": "operations",
+              "difficulty": "hard",
+              "question": "Trong cấu trúc lập trình, khi muốn chương trình kiểm tra một điều kiện rồi mới thực hiện hành động (ví dụ: nếu chạm cạnh thì bật lại), em dùng cấu trúc nào?",
+              "image": "/assets/icons/feature-target.png",
+              "imageAlt": "Cấu trúc rẽ nhánh Scratch",
+              "options": [
+                "Cấu trúc rẽ nhánh (Nếu... thì... / If... then...)",
+                "Cấu trúc lưu tệp",
+                "Cấu trúc tắt máy",
+                "Cấu trúc in ấn"
+              ],
+              "correctAnswer": "Cấu trúc rẽ nhánh (Nếu... thì... / If... then...)",
+              "explanation": "Cấu trúc rẽ nhánh (If... then...) giúp chương trình đưa ra lựa chọn hành động dựa trên việc điều kiện đúng hay sai."
+            },
+            {
+              "id": "g5-e5-q8",
+              "grade": 5,
+              "examId": "g5-de-5",
+              "topicId": "operations",
+              "difficulty": "hard",
+              "question": "Để lưu điểm số của người chơi trong một trò chơi Scratch và tăng dần điểm khi trả lời đúng, em nên tạo thành phần nào?",
+              "image": "/assets/icons/feature-trophy.png",
+              "imageAlt": "Biến số trong Scratch",
+              "options": [
+                "Một biến số (Variable) tên là Điểm",
+                "Một phông nền mới",
+                "Một âm thanh trống",
+                "Một thư mục ngoài màn hình"
+              ],
+              "correctAnswer": "Một biến số (Variable) tên là Điểm",
+              "explanation": "Biến số dùng để lưu trữ giá trị có thể thay đổi trong quá trình chạy chương trình, như điểm số hoặc thời gian."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

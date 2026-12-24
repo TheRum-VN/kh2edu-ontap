@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 250" role="img" aria-label="Hình 2. Sơ đồ hình cây của tủ sách">
+  <rect width="560" height="250" rx="20" fill="#f8fbff" stroke="#cfe4ff" stroke-width="3"/>
+
+  <!-- Tree connectors -->
+  <path d="M280 54 L280 78 M145 78 L415 78 M145 78 L145 102 M415 78 L415 102" fill="none" stroke="#475569" stroke-width="3"/>
+  <path d="M145 138 L145 162 M75 162 L215 162 M75 162 L75 182 M215 162 L215 182" fill="none" stroke="#475569" stroke-width="3"/>
+  <path d="M415 138 L415 162 M345 162 L485 162 M345 162 L345 182 M485 162 L485 182" fill="none" stroke="#475569" stroke-width="3"/>
+
+  <!-- Root: TỦ SÁCH -->
+  <rect x="210" y="18" width="140" height="36" rx="8" fill="#e2e8f0" stroke="#64748b" stroke-width="2.5"/>
+  <text x="280" y="42" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="800" fill="#0f172a">TỦ SÁCH</text>
+
+  <!-- Branch 1: SÁCH HỌC -->
+  <rect x="75" y="102" width="140" height="36" rx="8" fill="#dcfce7" stroke="#22c55e" stroke-width="2.5"/>
+  <text x="145" y="126" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="800" fill="#14532d">SÁCH HỌC</text>
+
+  <!-- Branch 2: TRUYỆN -->
+  <rect x="345" y="102" width="140" height="36" rx="8" fill="#ffedd5" stroke="#f97316" stroke-width="2.5"/>
+  <text x="415" y="126" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="800" fill="#7c2d12">TRUYỆN</text>
+
+  <!-- Leaves under SÁCH HỌC -->
+  <rect x="18" y="182" width="114" height="34" rx="8" fill="#dbeafe" stroke="#3b82f6" stroke-width="2.2"/>
+  <text x="75" y="204" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="800" fill="#1e3a8a">TOÁN</text>
+
+  <rect x="148" y="182" width="134" height="34" rx="8" fill="#dbeafe" stroke="#3b82f6" stroke-width="2.2"/>
+  <text x="215" y="204" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="800" fill="#1e3a8a">TIẾNG VIỆT</text>
+
+  <!-- Leaves under TRUYỆN -->
+  <rect x="292" y="182" width="124" height="34" rx="8" fill="#ffedd5" stroke="#f97316" stroke-width="2.2"/>
+  <text x="354" y="204" text-anchor="middle" font-family="Arial, sans-serif" font-size="12.5" font-weight="800" fill="#7c2d12">TRUYỆN TRANH</text>
+
+  <rect x="426" y="182" width="116" height="34" rx="8" fill="#ffedd5" stroke="#f97316" stroke-width="2.2"/>
+  <text x="484" y="204" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="800" fill="#7c2d12">CỔ TÍCH</text>
+
+  <text x="280" y="238" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-style="italic" font-weight="700" fill="#334155">Hình 2. Sơ đồ hình cây của tủ sách</text>
+</svg>

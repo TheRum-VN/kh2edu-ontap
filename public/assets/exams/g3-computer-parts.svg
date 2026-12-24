@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" role="img" aria-label="Hình 1. Các bộ phận của máy tính">
+  <rect width="520" height="260" rx="20" fill="#f8fbff" stroke="#cfe4ff" stroke-width="3"/>
+
+  <!-- 1: Monitor -->
+  <g transform="translate(80, 26)">
+    <rect x="0" y="0" width="150" height="104" rx="10" fill="#1e293b" stroke="#0f172a" stroke-width="3"/>
+    <rect x="8" y="8" width="134" height="84" rx="5" fill="#7dd3fc"/>
+    <path d="M8 70 Q50 54 90 68 T142 62 L142 92 L8 92 Z" fill="#38bdf8"/>
+    <rect x="64" y="104" width="22" height="16" fill="#475569"/>
+    <rect x="42" y="120" width="66" height="8" rx="4" fill="#334155"/>
+  </g>
+  <!-- Badge 1 -->
+  <g transform="translate(36, 36)">
+    <rect width="34" height="34" rx="8" fill="#ffe08a" stroke="#d97706" stroke-width="2.5"/>
+    <text x="17" y="23" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="800" fill="#7c2d12">1</text>
+  </g>
+  <line x1="70" y1="53" x2="86" y2="53" stroke="#d97706" stroke-width="2.5"/>
+
+  <!-- 3: Keyboard -->
+  <g transform="translate(76, 174)">
+    <rect x="0" y="0" width="166" height="44" rx="8" fill="#334155" stroke="#0f172a" stroke-width="2.5"/>
+    <g fill="#e2e8f0">
+      <rect x="10" y="8" width="14" height="8" rx="2"/>
+      <rect x="28" y="8" width="14" height="8" rx="2"/>
+      <rect x="46" y="8" width="14" height="8" rx="2"/>
+      <rect x="64" y="8" width="14" height="8" rx="2"/>
+      <rect x="82" y="8" width="14" height="8" rx="2"/>
+      <rect x="100" y="8" width="14" height="8" rx="2"/>
+      <rect x="118" y="8" width="14" height="8" rx="2"/>
+      <rect x="136" y="8" width="20" height="8" rx="2"/>
+
+      <rect x="10" y="20" width="18" height="8" rx="2"/>
+      <rect x="32" y="20" width="14" height="8" rx="2"/>
+      <rect x="50" y="20" width="14" height="8" rx="2"/>
+      <rect x="68" y="20" width="14" height="8" rx="2"/>
+      <rect x="86" y="20" width="14" height="8" rx="2"/>
+      <rect x="104" y="20" width="14" height="8" rx="2"/>
+      <rect x="122" y="20" width="34" height="8" rx="2"/>
+
+      <rect x="10" y="31" width="22" height="7" rx="2"/>
+      <rect x="38" y="31" width="76" height="7" rx="2"/>
+      <rect x="120" y="31" width="36" height="7" rx="2"/>
+    </g>
+  </g>
+  <!-- Badge 3 -->
+  <g transform="translate(30, 179)">
+    <rect width="34" height="34" rx="8" fill="#ffe08a" stroke="#d97706" stroke-width="2.5"/>
+    <text x="17" y="23" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="800" fill="#7c2d12">3</text>
+  </g>
+  <line x1="64" y1="196" x2="78" y2="196" stroke="#d97706" stroke-width="2.5"/>
+
+  <!-- 2: System Unit (Thân máy) -->
+  <g transform="translate(296, 36)">
+    <rect x="0" y="0" width="84" height="172" rx="10" fill="#334155" stroke="#0f172a" stroke-width="3"/>
+    <rect x="10" y="14" width="64" height="14" rx="4" fill="#1e293b"/>
+    <rect x="10" y="36" width="64" height="14" rx="4" fill="#1e293b"/>
+    <circle cx="42" cy="84" r="10" fill="#38bdf8" stroke="#e0f2fe" stroke-width="2"/>
+    <rect x="16" y="122" width="52" height="6" rx="3" fill="#64748b"/>
+    <rect x="16" y="134" width="52" height="6" rx="3" fill="#64748b"/>
+    <rect x="16" y="146" width="52" height="6" rx="3" fill="#64748b"/>
+  </g>
+  <!-- Badge 2 -->
+  <g transform="translate(402, 52)">
+    <rect width="34" height="34" rx="8" fill="#ffe08a" stroke="#d97706" stroke-width="2.5"/>
+    <text x="17" y="23" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="800" fill="#7c2d12">2</text>
+  </g>
+  <line x1="380" y1="69" x2="402" y2="69" stroke="#d97706" stroke-width="2.5"/>
+
+  <!-- 4: Mouse -->
+  <g transform="translate(398, 166)">
+    <rect x="0" y="0" width="38" height="54" rx="19" fill="#475569" stroke="#0f172a" stroke-width="2.5"/>
+    <line x1="19" y1="2" x2="19" y2="24" stroke="#cbd5e1" stroke-width="2"/>
+    <line x1="2" y1="24" x2="36" y2="24" stroke="#cbd5e1" stroke-width="2"/>
+    <rect x="16" y="8" width="6" height="10" rx="3" fill="#94a3b8"/>
+  </g>
+  <!-- Badge 4 -->
+  <g transform="translate(454, 176)">
+    <rect width="34" height="34" rx="8" fill="#ffe08a" stroke="#d97706" stroke-width="2.5"/>
+    <text x="17" y="23" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="800" fill="#7c2d12">4</text>
+  </g>
+  <line x1="436" y1="193" x2="454" y2="193" stroke="#d97706" stroke-width="2.5"/>
+
+  <text x="260" y="246" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-style="italic" font-weight="700" fill="#334155">Hình 1. Các bộ phận của máy tính</text>
+</svg>
