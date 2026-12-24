@@ -32,8 +32,8 @@ export function AppHeader({ activeScreen, onNavigate }) {
                   KH2Edu
                 </span>
               </div>
-              <span className="mt-1 rounded-full bg-white px-3 py-0.5 text-[11px] font-extrabold tracking-wide text-[#0d3a8a] shadow-sm">
-                Học vui • Ôn tốt • Vươn xa
+              <span className="mt-1 whitespace-nowrap rounded-full bg-white px-3 py-0.5 text-[11px] font-extrabold tracking-wide text-[#0d3a8a] shadow-sm">
+                Trường Tiểu học Kiến Hải 2
               </span>
             </button>
 
